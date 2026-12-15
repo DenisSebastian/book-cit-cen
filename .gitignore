@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100/
+.Trashes/
+.fseventsd/
+.TemporaryItems/
+.apdisk
+
+# Quarto: caché y salidas temporales
+/.quarto/
+/_book/
+/_freeze/
+
+# RStudio: estado local de la sesión
+/.Rproj.user/
+/.Rhistory
+/.RData
+/.Ruserdata
+
+# Archivos temporales de editores
+*.swp
+*.swo
+*~
