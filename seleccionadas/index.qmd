@@ -1,0 +1,7 @@
+# Ideas Seleccionadas
+
+**«Seleccionadas» es el nombre de esta sección del libro; A1, B3 y C1 son ideas priorizadas para prefactibilidad interna, no proyectos aprobados por el CEN.** El [resultado vigente](../evaluacion/resultados.qmd) propone una idea de cada temática con requisitos de imagen diferenciados. La [matriz de decisión](../evaluacion/matriz.qmd) muestra las condiciones actuales de la terna y las alternativas que permanecen en el banco.
+
+Las tres fichas siguen una secuencia común: decisión territorial, insumos, método comparativo, resultados, colaboración y juicio de evaluación. A1 exige imágenes de períodos regulares y comparables; B3, alta resolución; C1, oportunidad de actualización, vegetación o combustible potencial e infraestructura expuesta. Usuario, territorio, calendario, dedicación, datos y permisos siguen **por definir**.
+
+No existe un presupuesto que permita estimar costos por idea. El posible aporte del CEN se limita a **insumos, especialistas y tiempo de procesamiento**, sujeto a disponibilidad y autorización; no se considera un aporte monetario. La terna debe demostrar valor conjunto antes de ingresar al proceso institucional del CEN.

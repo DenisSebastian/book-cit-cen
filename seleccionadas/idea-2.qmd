@@ -1,0 +1,52 @@
+# B3 · Arbolado urbano
+
+<p class="idea-subtitle">Cobertura de copas por barrio para orientar infraestructura verde</p>
+
+<figure class="idea-hero">
+  <img src="../images/b3-arbolado-urbano.jpeg" alt="Vista aérea de un parque urbano, imagen referencial">
+  <figcaption>Imagen referencial; no constituye evidencia del piloto.</figcaption>
+</figure>
+
+## 1. Resumen ejecutivo
+
+Una municipalidad puede conocer sus áreas verdes administradas sin disponer de una medición comparable de **cobertura de copas por barrio**. Se propone delimitar copas arbóreas en un sector urbano y resumir su superficie por unidades territoriales acordadas con el usuario. El producto ayudaría a identificar barrios para verificar déficit de sombra y discutir intervenciones de infraestructura verde. La idea se recomienda para **prefactibilidad**, condicionada a imágenes cercanas a 1 m, permisos de uso y una referencia independiente.
+
+## 2. Problema, objetivo y alcance
+
+La decisión específica es **qué barrios y espacios públicos revisar primero para mantención o nuevas intervenciones de arbolado**. La comuna, los barrios, la fecha de análisis y la institución usuaria aún no están definidos. La unidad principal de resultado será el porcentaje de superficie cubierta por copa en cada barrio, acompañado de su incertidumbre. Esta medida no equivale a un inventario de árboles individuales ni demuestra beneficios térmicos o sanitarios por sí sola.
+
+La pregunta académica es si un método de segmentación con imágenes de alta resolución identifica mejor las copas urbanas —en especial bajo sombras, junto a edificios y en árboles pequeños— que una clasificación espectral sencilla. El estudio de [Chen y colaboradores](https://doi.org/10.3390/rs15030765) ofrece un antecedente de comparación con imágenes multitemporales de alta resolución; su desempeño no puede extrapolarse sin prueba local.
+
+## 3. Requerimientos e insumos
+
+Se necesitan imágenes ópticas ortorrectificadas, idealmente **submétricas o cercanas a 1 m**, con fecha, resolución, metadatos y permiso explícito para procesar y publicar resultados derivados. Si hay dos estaciones comparables, podrán evaluarse beneficios de una segunda fecha; una sola fecha permite un piloto mínimo. También se requieren límites barriales estables y muestras de copas y no copas interpretadas en imágenes aún más finas o verificadas en terreno, incluidas zonas con sombra, césped, jardines, techos y otros objetos confundibles.
+
+La existencia de métodos publicados está documentada; **no está confirmada la disponibilidad de imágenes adecuadas para una comuna chilena**, ni un municipio usuario, ni muestras independientes, ni el tiempo de cómputo y apoyo técnico del CEN. Una imagen Sentinel-2 de 10 m puede servir para contexto vegetal general, pero no reemplaza la resolución necesaria para delimitar copas urbanas finas.
+
+## 4. Método y validación
+
+Se acordará una definición operativa de «copa» y se seleccionarán barrios con distinta densidad, tejido urbano y tamaño de árboles. Tras controlar geometría y sombras, se entrenará un segmentador sobre áreas separadas espacialmente de los barrios de prueba. La línea base será una clasificación simple de vegetación sobre la misma imagen. Si existen dos fechas comparables, se medirá por separado el valor de agregar información multitemporal.
+
+La evaluación usará puntos o polígonos de referencia **independientes del entrenamiento**. Se reportarán precisión, exhaustividad e intersección sobre unión de la clase copa, además de error e intervalo de confianza del porcentaje de cobertura por barrio. Se revisarán errores por sombra, árboles pequeños y tipo de tejido urbano. Un mapa visualmente convincente no sustituye esa validación; para estimar áreas e incertidumbre se seguirán las [buenas prácticas de Olofsson y colaboradores](https://doi.org/10.1016/j.rse.2014.02.015) adaptadas al muestreo del piloto.
+
+## 5. Resultados esperados
+
+**Entregable:** mapa de copas fechado, tabla de cobertura por barrio, áreas de incertidumbre y reporte de exactitud. **Uso:** orientar revisión municipal y priorizar sectores donde considerar arbolado o mantención, junto con criterios de espacio disponible y equidad que el usuario deberá aportar. **Aporte académico:** medir la ganancia del método de segmentación frente a la línea base y, si hay datos, el efecto de la segunda fecha en barrios con distintas condiciones urbanas.
+
+## 6. Viabilidad y colaboración
+
+El CIT definiría las unidades de análisis, la pregunta territorial, el muestreo, la validación y el vínculo municipal. El CEN podría contribuir con imágenes de resolución adecuada, procesamiento de mosaicos y especialistas en segmentación, sujeto a disponibilidad y autorización. Si no se verifica un aporte específico del CEN, el alcance debe replantearse antes de presentarlo como colaboración institucional.
+
+El riesgo principal es **no disponer de imágenes finas con permisos suficientes**. También pueden dificultar la prueba la sombra, la falta de muestras externas y diferencias estacionales. No hay presupuesto, dedicaciones ni calendario acordados, por lo que el plazo exploratorio del banco no es un compromiso.
+
+## 7. Juicio de evaluación
+
+La [matriz vigente](../evaluacion/matriz.qmd#matriz-vigente) mantiene B3 en la terna porque concentra interés de ambas direcciones, figura en el voto por las tres temáticas y permite una decisión municipal delimitada. Esa preferencia no resuelve la disponibilidad de imágenes finas, los permisos ni la validación independiente; deben comprobarse antes de proponer un piloto.
+
+**Recomendación: avanzar a prefactibilidad condicionada.** Antes de piloto deben identificarse municipio, área, imágenes y licencias, muestra independiente, umbrales de calidad y tarea concreta del CEN. Si falta la resolución necesaria, comparar B2 caminos rurales como alternativa de cartera; B2 también exige revisar la calidad de sus imágenes y la continuidad de la red vial.
+
+## 8. Referencias
+
+- [Chen et al. (2023), *Remote Sensing*](https://doi.org/10.3390/rs15030765): segmentación de copa urbana con imágenes multitemporales de alta resolución.
+- [Olofsson et al. (2014), *Remote Sensing of Environment*](https://doi.org/10.1016/j.rse.2014.02.015): evaluación de exactitud e incertidumbre de superficies cartografiadas.
+- [Copernicus Emergency Management Service, clases de resolución de imágenes](https://mapping.emergency.copernicus.eu/about/using-of-earth-observation-data/): distinción entre imágenes muy finas y productos regionales; no implica disponibilidad para este piloto.

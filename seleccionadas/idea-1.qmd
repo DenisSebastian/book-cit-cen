@@ -1,0 +1,48 @@
+# A1 · Expansión urbana
+
+<p class="idea-subtitle">Seguimiento periódico del crecimiento urbano y el sellado del suelo</p>
+
+<figure class="idea-hero">
+  <img src="../images/a1-expansion-urbana.jpeg" alt="Expansión urbana observada desde altura, imagen referencial">
+  <figcaption>Imagen referencial; no constituye evidencia del piloto.</figcaption>
+</figure>
+
+## 1. Resumen ejecutivo
+
+El crecimiento urbano puede reemplazar suelos permeables antes de que los instrumentos de planificación y los catastros reflejen el cambio. Se propone una **serie satelital de períodos regulares y comparables** para identificar nuevas superficies construidas o selladas en el borde de una ciudad. El producto apoyaría la revisión municipal de drenaje, servicios y uso del suelo. La idea se incorpora a la terna de trabajo por el voto expresado en la revisión de prioridades; su avance como proyecto conjunto depende de demostrar un aporte adicional del CEN.
+
+## 2. Problema, objetivo y alcance
+
+La decisión concreta es **dónde verificar cambios recientes del suelo y revisar su relación con infraestructura y planificación**. La comuna, el período histórico, el tamaño mínimo de cambio y el usuario aún deben definirse. Se propone construir composiciones ópticas de intervalos regulares, con comparación entre temporadas equivalentes para no confundir estacionalidad con urbanización. Una frecuencia anual homóloga puede ser la línea base; una periodicidad más corta solo tendría sentido si las escenas útiles y el tamaño de los cambios la justifican.
+
+La pregunta académica es si una serie regular, controlada por estacionalidad y validada localmente, reduce los falsos cambios frente a comparar dos fechas aisladas. El resultado será un mapa de **cambio observable de cobertura y sellado potencial**, no una medición legal del uso de suelo ni una prueba de impermeabilidad hidráulica de cada parcela. El [World Settlement Footprint Tracker de la ESA](https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/tracking-urban-expansion-in-hazard-prone-areas) ya ofrece un antecedente de expansión de asentamientos con actualizaciones semestrales; el piloto deberá justificar qué agrega para una decisión local.
+
+## 3. Requerimientos e insumos
+
+Se requieren series [Sentinel-2 de reflectancia superficial](https://documentation.dataspace.copernicus.eu/Data/SentinelMissions/Sentinel2.html), fechas y metadatos comparables, máscaras de nubes y sombras, límites urbanos y capas municipales de drenaje y servicios. Imágenes más finas, fechadas y con permiso de uso, o inspección en terreno, permitirán comprobar una muestra de cambios. En áreas heterogéneas, la resolución de 10 m puede mezclar techos, pavimento, vegetación y suelo desnudo; el tamaño mínimo detectable debe establecerse antes de la evaluación.
+
+La existencia de series públicas está documentada, pero no se han comprobado aún cobertura útil para la ciudad elegida, imágenes de referencia, acceso municipal ni derechos de publicación de datos derivados. El CEN podría aportar archivo organizado, procesamiento periódico, control geométrico e imágenes de contraste de mayor resolución; **ese aporte debe acordarse y verificarse**, porque una comparación básica con datos abiertos también puede hacerla el CIT.
+
+## 4. Método y validación
+
+Se delimitará el borde urbano y se generarán composiciones de fechas homólogas. Tras armonizar geometría y reflectancia, se estimarán clases de cobertura y cambios persistentes. Se separarán construcción y sellado potencial de suelo desnudo temporal, extracción, cosecha y otras superficies confundibles. La línea base será una comparación de dos fechas; la serie regular deberá mostrar una mejora medible frente a ella y frente a un producto de asentamientos disponible.
+
+Se reservarán áreas completas para validación independiente, sin compartir parcelas vecinas entre entrenamiento y prueba. Se reportarán precisión y exhaustividad del cambio, error de superficie e incertidumbre por tipo de borde urbano y tamaño de objeto. Las manchas detectadas se cruzarán con planes, redes de drenaje o servicios **como señal para inspección**, no como diagnóstico automático de incumplimiento o capacidad insuficiente.
+
+## 5. Resultados esperados
+
+**Entregable:** serie fechada, mapa de nuevas superficies selladas potenciales, polígonos para verificación y reporte de exactitud. **Uso:** orientar revisión municipal de cambios, drenaje y servicios. **Aporte académico:** medir cuánto mejora la persistencia temporal la distinción entre urbanización y cambios transitorios, y documentar el límite de resolución para objetos pequeños.
+
+## 6. Viabilidad y colaboración
+
+El CIT definiría la pregunta territorial con el municipio, integraría planificación y servicios, y diseñaría la muestra de validación. El CEN podría mantener el flujo de imágenes, aportar especialistas y procesar las series a escala, sujeto a autorización. El alcance conjunto solo se justifica si ese flujo o una fuente de mayor resolución ofrece una ventaja verificable. Presupuesto, personal y calendario siguen sin acordar.
+
+## 7. Juicio de evaluación
+
+La [matriz vigente](../evaluacion/matriz.qmd#matriz-vigente) prioriza A1 para prefactibilidad por el interés en imágenes de períodos regulares y una decisión municipal verificable. Primero deben documentarse usuario, periodicidad, área, referencia independiente y ventaja concreta de trabajar con el CEN. Si esa ventaja no aparece, la idea puede seguir siendo valiosa para el CIT, pero aún no sustenta un proyecto conjunto.
+
+## 8. Referencias
+
+- [ESA, *World Settlement Footprint Tracker*](https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/tracking-urban-expansion-in-hazard-prone-areas): antecedente de seguimiento periódico de asentamientos.
+- [USGS, comparación de sensores para superficies impermeables](https://www.usgs.gov/publications/performances-worldview-3-sentinel-2-and-landsat-8-data-mapping-impervious-surface): límites de escala en entornos urbanos heterogéneos.
+- [Copernicus, Sentinel-2](https://documentation.dataspace.copernicus.eu/Data/SentinelMissions/Sentinel2.html): productos y características de la serie propuesta.

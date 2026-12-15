@@ -1,0 +1,11 @@
+# Banco de Ideas
+
+El banco preparado por el CIT reúne **15 propuestas exploratorias** en tres grupos. La versión actual incorpora **B4, agricultura de precisión**. Es un insumo de preselección para responder al siguiente paso conversado el 27 de octubre: preparar tres ideas para el laboratorio de ideas del CEN. **No son quince proyectos acordados ni el banco oficial del CEN.**
+
+| Temática | Pregunta de decisión | Ideas |
+|---|---|---|
+| [A · Cambios del territorio](tematica-a.qmd) | ¿Qué cambió, dónde y con qué implicancia? | A1–A5 |
+| [B · Inventarios y segmentación](tematica-b.qmd) | ¿Qué elementos existen y dónde faltan registros? | B1–B5 |
+| [C · Riesgos y decisiones](tematica-c.qmd) | ¿Dónde priorizar verificación o intervención? | C1–C5 |
+
+Las duraciones del banco son estimaciones de **pilotos acotados**, contadas después de disponer de datos, permisos, contraparte y personal. No incluyen convenios, compras ni postulación a fondos. Los aportes del CEN son **necesidades potenciales**, sujetos a confirmación.

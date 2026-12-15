@@ -1,0 +1,9 @@
+# CEN
+
+El **Centro Espacial Nacional** es una infraestructura de la Fuerza Aérea de Chile en Cerrillos, Santiago, [inaugurada el 23 de diciembre de 2025](https://fach.mil.cl/presidente-de-la-republica-inaugura-el-centro-espacial-nacional-hito). El CIT visitó el centro el 14 de octubre de 2026, conoció sus áreas de trabajo y escuchó una presentación estratégica.
+
+Durante esa visita se expusieron cuatro sistemas: satelital, comunicaciones, despliegue regional y educación, además de una línea de observación del dominio espacial (SDA). Sus nombres formales y cronogramas requieren confirmación institucional.
+
+Para el CIT, el punto de encuentro más directo es traducir datos de observación de la Tierra en indicadores y productos para decisiones públicas. El acceso a imágenes, Data Lake, HPC o IDE para un proyecto todavía **no está confirmado**.
+
+El [ciclo de vida de los proyectos](ciclo-proyectos.qmd) explica cómo una iniciativa pasa del laboratorio de ideas a la gestión del portafolio y qué pasos vendrían después de una decisión favorable.

@@ -1,0 +1,58 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "Hitos de la colaboración CIT–CEN",
+    "subtitle": "Trayectoria documentada · octubre–noviembre de 2026",
+    "animation": "none",
+    "visual_preset": "editorial",
+    "quality_profile": "showcase",
+    "viewBox": [1200, 680],
+    "views": [
+      {
+        "id": "primeros-encuentros",
+        "label": "Primeros encuentros",
+        "focus": ["visita", "reunion"],
+        "note": "La visita y la reunión abrieron la colaboración y definieron el encargo de preparar ideas."
+      },
+      {
+        "id": "preseleccion-interna",
+        "label": "Preselección interna",
+        "focus": ["banco", "evaluacion"],
+        "note": "El CIT pasó de quince opciones exploratorias a tres candidatas para conversar con el CEN."
+      }
+    ]
+  },
+  "lanes": [
+    { "id": "trayectoria", "label": "Trayectoria documentada" }
+  ],
+  "mainPath": ["visita", "reunion", "banco", "evaluacion"],
+  "nodes": [
+    { "id": "visita", "lane": "trayectoria", "col": 0, "type": "frontend", "label": "Visita al CEN", "sublabel": "14 oct 2026", "tag": "Primer contacto" },
+    { "id": "reunion", "lane": "trayectoria", "col": 1, "type": "backend", "label": "Reunión", "sublabel": "27 oct 2026", "tag": "Tres ideas" },
+    { "id": "banco", "lane": "trayectoria", "col": 2, "type": "database", "label": "Banco de ideas", "sublabel": "5 nov 2026", "tag": "15 opciones" },
+    { "id": "evaluacion", "lane": "trayectoria", "col": 3, "type": "security", "label": "Evaluación", "sublabel": "23 nov 2026", "tag": "Terna preliminar" }
+  ],
+  "edges": [
+    { "from": "visita", "to": "reunion" },
+    { "from": "reunion", "to": "banco" },
+    { "from": "banco", "to": "evaluacion", "variant": "emphasis" }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Exploración inicial",
+      "items": ["El CIT conoció las capacidades del CEN", "Se acordó preparar tres ideas de interés mutuo"]
+    },
+    {
+      "dot": "emerald",
+      "title": "Banco exploratorio",
+      "items": ["Quince ideas en tres temáticas", "La terna sugerida el 5 de noviembre no fue una selección conjunta"]
+    },
+    {
+      "dot": "amber",
+      "title": "Estado al 23 de noviembre",
+      "items": ["A2: bosque nativo · B5: depósitos mineros · C2: inundación", "Preselección del CIT pendiente de conversación con el CEN"]
+    }
+  ]
+}

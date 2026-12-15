@@ -1,0 +1,851 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Bitácora de colaboración CIT–CEN",
+    "section": "",
+    "text": "Sobre este libro",
+    "crumbs": [
+      "Sobre este libro"
+    ]
+  },
+  {
+    "objectID": "index.html#origen",
+    "href": "index.html#origen",
+    "title": "Bitácora de colaboración CIT–CEN",
+    "section": "Origen",
+    "text": "Origen\nEste libro nace de la visita del Centro de Inteligencia Territorial (CIT) de la Universidad Adolfo Ibáñez al Centro Espacial Nacional (CEN) en octubre de 2026 y de las conversaciones posteriores sobre una posible colaboración. Reúne los hitos de ese acercamiento, el banco de ideas territoriales y la evaluación interna para seguir la evolución del proyecto.\n\n\n\nCentro de Inteligencia Territorial de la Universidad Adolfo Ibáñez",
+    "crumbs": [
+      "Sobre este libro"
+    ]
+  },
+  {
+    "objectID": "index.html#cómo-leerlo",
+    "href": "index.html#cómo-leerlo",
+    "title": "Bitácora de colaboración CIT–CEN",
+    "section": "Cómo leerlo",
+    "text": "Cómo leerlo\nLa Introducción plantea el propósito de la colaboración. Estado y próximos pasos muestra el avance documentado, los hitos y los trabajos futuros. Después, CEN presenta el contexto institucional y el ciclo de vida de sus proyectos; Banco de Ideas reúne las quince opciones; Evaluación explica la comparación; e Ideas Seleccionadas desarrolla la terna priorizada para prefactibilidad interna. Reuniones conserva el detalle de las conversaciones y Bibliografía identifica las fuentes.",
+    "crumbs": [
+      "Sobre este libro"
+    ]
+  },
+  {
+    "objectID": "index.html#alcance-del-registro",
+    "href": "index.html#alcance-del-registro",
+    "title": "Bitácora de colaboración CIT–CEN",
+    "section": "Alcance del registro",
+    "text": "Alcance del registro\nEsta es una bitácora de exploración, no la memoria de un proyecto aprobado. «Registrado» identifica un avance descrito en el libro; «propuesto» señala una idea de trabajo del CIT; y «pendiente» indica datos o acuerdos que requieren confirmación. Las acciones futuras permanecen sin fecha cuando todavía no existe un plazo acordado. La cronología conserva las distintas etapas de la preselección.",
+    "crumbs": [
+      "Sobre este libro"
+    ]
+  },
+  {
+    "objectID": "intro.html",
+    "href": "intro.html",
+    "title": "1  Introducción",
+    "section": "",
+    "text": "1.1 Punto de encuentro entre CIT y CEN\nEl CIT busca convertir observación de la Tierra, análisis espacial e integración de datos en evidencia útil para decisiones territoriales. El CEN reúne capacidades de desarrollo y operación espacial, procesamiento de información satelital e innovación. La colaboración se explora en la intersección de esas capacidades: partir de un problema y un usuario concretos, comprobar datos y aportes, y formular un piloto verificable. Esta complementariedad es una hipótesis de trabajo, sujeta a acuerdos institucionales.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introducción</span>"
+    ]
+  },
+  {
+    "objectID": "intro.html#de-la-conversación-a-una-propuesta",
+    "href": "intro.html#de-la-conversación-a-una-propuesta",
+    "title": "1  Introducción",
+    "section": "1.2 De la conversación a una propuesta",
+    "text": "1.2 De la conversación a una propuesta\nEn la reunión del 27 de octubre de 2026 se planteó que el CIT prepararía tres ideas de interés potencial para ambas instituciones y las presentaría al laboratorio de ideas del CEN. Según el proceso explicado en esa reunión, una iniciativa pasa por recepción, maduración, formulación y evaluación técnica y estratégica antes de un eventual ingreso al portafolio. Preparar una terna no equivale a superar esas etapas.\nUna propuesta conjunta necesita definir el problema, el usuario, el territorio, los datos y permisos, la validación, los aportes de cada institución y la forma de colaboración. El capítulo siguiente muestra cuánto ha avanzado ese trabajo y qué decisiones permanecen abiertas.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introducción</span>"
+    ]
+  },
+  {
+    "objectID": "estado.html",
+    "href": "estado.html",
+    "title": "2  Estado y próximos pasos",
+    "section": "",
+    "text": "2.1 Hitos y trayectoria\nEste capítulo sigue el recorrido de la colaboración, desde el primer encuentro hasta la revisión interna de prioridades del 15 de diciembre de 2026. Las acciones sin fecha no se consideran realizadas por el solo paso del tiempo.\nEl 14 de octubre de 2026, una delegación del CIT visitó el CEN en Cerrillos. El equipo conoció las instalaciones y recorrió cuatro áreas: ensamblaje satelital, control de misión, ciencia de datos e innovación. La visita abrió la exploración de posibles aplicaciones territoriales de la información satelital, sin dejar todavía un proyecto conjunto definido.\nEl 27 de octubre, una reunión de seguimiento permitió conocer el laboratorio de ideas, el ciclo con que el CEN transforma iniciativas en proyectos y parte de su portafolio. Se planteó entonces que el CIT prepararía tres ideas de posible interés mutuo para presentarlas al laboratorio. También se explicó que, ante una eventual postulación a fondos, el CEN podría actuar como socio estratégico y la universidad como entidad postulante, según las condiciones de una propuesta concreta.\nA partir de esa conversación, el CIT reunió el 5 de noviembre un banco exploratorio de quince ideas agrupadas en cambios del territorio, inventarios y riesgos. La sugerencia inicial para discusión fue A4 (línea de costa), B5 (depósitos mineros) y C5 (riego). Era un punto de partida para comparar opciones, no una selección acordada con el CEN.\nEl 23 de noviembre, una revisión interna consideró para conversación A2 (bosque nativo), B5 (depósitos mineros) y C2 (inundación). Fue una propuesta preliminar; la evolución de la terna muestra cómo cambió después.\nEl 15 de diciembre se incorporaron a la revisión editorial las prioridades comunicadas por dos integrantes de la dirección del CIT. El primer análisis recomendó B3 (cobertura arbórea urbana), B5 (depósitos mineros) y C2 (inundación e infraestructura) por interés y factibilidad preliminar. Un voto posterior propuso A1 (expansión urbana), B3 y C1 (incendios), una idea por temática, y precisó las imágenes necesarias para cada una. Esa terna pasó a ser la preferencia de trabajo para prefactibilidad, con condiciones técnicas pendientes, especialmente para A1 y C1. Fundamento de la revisión.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Estado y próximos pasos</span>"
+    ]
+  },
+  {
+    "objectID": "estado.html#hitos-y-trayectoria",
+    "href": "estado.html#hitos-y-trayectoria",
+    "title": "2  Estado y próximos pasos",
+    "section": "",
+    "text": "14 oct 2026Visita al CEN\n\n\n27 oct 2026Reunión de seguimiento\n\n\n5 nov 2026Banco de ideas\n\n\n23 nov 2026Revisión de ideas\n\n\n15 dic 2026Revisión de prioridades",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Estado y próximos pasos</span>"
+    ]
+  },
+  {
+    "objectID": "estado.html#estado-actual",
+    "href": "estado.html#estado-actual",
+    "title": "2  Estado y próximos pasos",
+    "section": "2.2 Estado actual",
+    "text": "2.2 Estado actual\nAl cierre documentado, la colaboración se encuentra en prefactibilidad interna de ideas. La terna de trabajo A1–B3–C1 representa cambios territoriales, inventarios y riesgos; es una preferencia de cartera, todavía no una selección sustentada por proyectos formulados. Cada idea debe convertirse en una propuesta comparable con usuario, territorio, datos y validación definidos. Ideas priorizadas.\nLa terna aún no ha ingresado de manera confirmada al ciclo de evaluación del CEN. No consta aprobación de ninguna idea, selección de un proyecto conjunto, acceso comprometido a imágenes o infraestructura, ni financiamiento acordado. Esta distinción permite leer los avances del CIT sin atribuir decisiones a la institución contraparte.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Estado y próximos pasos</span>"
+    ]
+  },
+  {
+    "objectID": "estado.html#trabajos-futuros",
+    "href": "estado.html#trabajos-futuros",
+    "title": "2  Estado y próximos pasos",
+    "section": "2.3 Trabajos futuros",
+    "text": "2.3 Trabajos futuros\n\n2.3.1 Antes de una decisión del CEN\nPrimero corresponde contrastar la terna de trabajo con los equipos del CIT e identificar para cada candidata la institución usuaria y un territorio piloto. Para A1 hay que fijar períodos regulares comparables y comprobar qué aporta el CEN frente a las fuentes abiertas; para B3, verificar imágenes cercanas a 1 m y muestras independientes; para C1, elegir un incendio retrospectivo y medir latencia, cobertura, material combustible potencial y calidad de las capas de infraestructura. Si alguna prueba falla, se revisarán alternativas de la misma temática: A2 para cambios territoriales, B2 para inventarios y C2 para riesgos. B5 sigue como comparador técnico si se reconsidera la preferencia de una idea por temática. También queda por confirmar el interés de dirección para la versión vigente de B4. En paralelo, debe confirmarse con Joselyn y Claudia el mecanismo de ingreso al laboratorio de ideas y el encaje con proyectos del portafolio del CEN.\nDespués habrá que comprobar con Ciencia de Datos del CEN la disponibilidad y condiciones de uso de sensores, imágenes, catálogo, cómputo e IDE. Con esa información podrían prepararse fichas de piloto que incluyan validación, responsables y recursos. Solo si ambas instituciones confirman interés en una propuesta concreta tendría sentido acordar aportes, permisos, calendario y una eventual vía de financiamiento. Estas tareas aún no tienen responsables internos ni fechas límite acordadas.\n\n\n2.3.2 Si una iniciativa pasa a proyecto\nUna decisión favorable del CEN abriría la segunda etapa del ciclo de vida de sus proyectos. Sus seis pasos son priorización (8), ingreso al portafolio (9), planificación (10), ejecución (11), seguimiento y control (12), y transferencia o cierre (13). Si una propuesta CIT–CEN llega a ese punto, habrá que confirmar la decisión de ingreso y acordar responsables, recursos, productos, validación y destinatarios de los resultados. Esta es una agenda condicional: ninguna de las ideas del CIT figura todavía como proyecto aprobado o incorporado al portafolio.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Estado y próximos pasos</span>"
+    ]
+  },
+  {
+    "objectID": "cen/index.html",
+    "href": "cen/index.html",
+    "title": "CEN",
+    "section": "",
+    "text": "El Centro Espacial Nacional es una infraestructura de la Fuerza Aérea de Chile en Cerrillos, Santiago, inaugurada el 23 de diciembre de 2025. El CIT visitó el centro el 14 de octubre de 2026, conoció sus áreas de trabajo y escuchó una presentación estratégica.\nDurante esa visita se expusieron cuatro sistemas: satelital, comunicaciones, despliegue regional y educación, además de una línea de observación del dominio espacial (SDA). Sus nombres formales y cronogramas requieren confirmación institucional.\nPara el CIT, el punto de encuentro más directo es traducir datos de observación de la Tierra en indicadores y productos para decisiones públicas. El acceso a imágenes, Data Lake, HPC o IDE para un proyecto todavía no está confirmado.\nEl ciclo de vida de los proyectos explica cómo una iniciativa pasa del laboratorio de ideas a la gestión del portafolio y qué pasos vendrían después de una decisión favorable.",
+    "crumbs": [
+      "CEN"
+    ]
+  },
+  {
+    "objectID": "cen/mision.html",
+    "href": "cen/mision.html",
+    "title": "3  Misión",
+    "section": "",
+    "text": "3.1 Orientación presentada al CIT\nLa estructura orgánica publicada por la Fuerza Aérea de Chile describe al CEN como un órgano de la Dirección Espacial cuya función es materializar iniciativas de investigación, innovación, desarrollo y emprendimiento impulsadas por el Estado y la institución en los ámbitos espacial, geoespacial, de grandes datos y afines. La fuente denomina este mandato «función», no lo presenta como una declaración formal titulada «misión».\nEn la presentación institucional de su inauguración, la FACh explica que el centro reúne investigación científica, desarrollo tecnológico y operación satelital para fortalecer las capacidades espaciales nacionales y apoyar decisiones del Estado con información geoespacial. Su director también ha señalado como objetivo la autonomía del país y la soberanía sobre sus datos e información. Fuente: FACh, julio de 2026.\nPara la colaboración con el CIT, esa función abre un espacio de trabajo en el uso de observación terrestre para producir evidencia territorial. La definición de un proyecto concreto, el acceso a datos y los aportes de cada institución aún requieren acuerdos propios.\nLa denominación exacta, responsables y estado de estas líneas se deben confirmar con el CEN. Las fechas mencionadas para Echo 1 y Echo 2 no identifican con certeza la etapa de cada misión y no se usan aquí como compromisos.",
+    "crumbs": [
+      "CEN",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Misión</span>"
+    ]
+  },
+  {
+    "objectID": "cen/mision.html#orientación-presentada-al-cit",
+    "href": "cen/mision.html#orientación-presentada-al-cit",
+    "title": "3  Misión",
+    "section": "",
+    "text": "Línea\nAlcance consignado en la visita\nRelevancia para CIT\n\n\n\n\nSistema Nacional Satelital\nDesarrollo, adquisición, operación y productos satelitales\nObservación terrestre y aplicaciones territoriales\n\n\nSistema Nacional de Comunicaciones\nCoordinación nacional y con Fuerzas Armadas\nAlcance civil por precisar\n\n\nSistema Nacional Regional\nCentros previstos en Antofagasta y Magallanes\nDemandas territoriales por explorar\n\n\nSistema Nacional Satelital en Educación\nComponente educativo\nFormación e investigación aplicada por definir\n\n\nSDA\nObservación del dominio espacial\nRelación con operaciones por documentar",
+    "crumbs": [
+      "CEN",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Misión</span>"
+    ]
+  },
+  {
+    "objectID": "cen/mision.html#preguntas-para-la-colaboración",
+    "href": "cen/mision.html#preguntas-para-la-colaboración",
+    "title": "3  Misión",
+    "section": "3.2 Preguntas para la colaboración",
+    "text": "3.2 Preguntas para la colaboración\n¿Qué problemas públicos prioriza el CEN? ¿Qué productos y datos pueden usarse en investigación y pilotos? ¿Qué restricciones existen para publicación, cómputo y difusión? Esas respuestas son necesarias antes de definir el alcance de un proyecto conjunto.",
+    "crumbs": [
+      "CEN",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Misión</span>"
+    ]
+  },
+  {
+    "objectID": "cen/departamentos.html",
+    "href": "cen/departamentos.html",
+    "title": "4  Departamentos",
+    "section": "",
+    "text": "4.1 Laboratorio de ensamblaje satelital\nDurante la visita se conocieron cuatro áreas funcionales. No consta que todas tengan rango formal de «departamento»; sus denominaciones deben confirmarse con el CEN.\nEl recorrido incluyó el laboratorio donde se ensamblan satélites pequeños. También se describieron capacidades de diseño, integración y pruebas de tecnologías espaciales; el nombre formal y el estado operativo de cada una deben confirmarse con el CEN.",
+    "crumbs": [
+      "CEN",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Departamentos</span>"
+    ]
+  },
+  {
+    "objectID": "cen/departamentos.html#laboratorio-de-ensamblaje-satelital",
+    "href": "cen/departamentos.html#laboratorio-de-ensamblaje-satelital",
+    "title": "4  Departamentos",
+    "section": "",
+    "text": "Figura 4.1: Trabajo en el laboratorio de ensamblaje satelital.",
+    "crumbs": [
+      "CEN",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Departamentos</span>"
+    ]
+  },
+  {
+    "objectID": "cen/departamentos.html#operaciones-y-control-de-misión",
+    "href": "cen/departamentos.html#operaciones-y-control-de-misión",
+    "title": "4  Departamentos",
+    "section": "4.2 Operaciones y control de misión",
+    "text": "4.2 Operaciones y control de misión\nEsta área fue presentada como el espacio desde el que se controlan satélites y se adquieren imágenes. Para evaluar un piloto territorial todavía hace falta conocer las misiones operadas, la frecuencia de captura, la latencia y el flujo de entrega de los datos.\n\n\n\n\n\n\nFigura 4.2: Personal trabajando frente a monitores en una sala de control de misión.",
+    "crumbs": [
+      "CEN",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Departamentos</span>"
+    ]
+  },
+  {
+    "objectID": "cen/departamentos.html#ciencia-de-datos-e-innovación",
+    "href": "cen/departamentos.html#ciencia-de-datos-e-innovación",
+    "title": "4  Departamentos",
+    "section": "4.3 Ciencia de Datos e Innovación",
+    "text": "4.3 Ciencia de Datos e Innovación\nEn Ciencia de Datos se relató trabajo con procesamiento masivo e IA. La apertura pública del geoportal fue presentada como prevista, sin fecha confirmada. La existencia de infraestructura no acredita su disponibilidad para el CIT. En Innovación, la reunión posterior del 27 de octubre aclaró el ciclo general de iniciativas, pero todavía falta confirmar el formato de presentación de propuestas.",
+    "crumbs": [
+      "CEN",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Departamentos</span>"
+    ]
+  },
+  {
+    "objectID": "cen/ciclo-proyectos.html",
+    "href": "cen/ciclo-proyectos.html",
+    "title": "5  Proyectos en CEN",
+    "section": "",
+    "text": "5.1 Ciclo de vida de los proyectos\nEl ciclo de vida expuesto en la reunión del 27 de octubre de 2026 tiene dos etapas y trece pasos. La primera comprende los siete pasos del laboratorio de ideas. Luego se decide si la iniciativa pasa a proyecto. Solo una decisión favorable permite continuar a la segunda etapa, la gestión del portafolio, que reúne los pasos 8 al 13. Los responsables, plazos y criterios formales de aprobación aún deben confirmarse con el CEN.",
+    "crumbs": [
+      "CEN",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Proyectos en CEN</span>"
+    ]
+  },
+  {
+    "objectID": "cen/ciclo-proyectos.html#ciclo-de-vida-de-los-proyectos",
+    "href": "cen/ciclo-proyectos.html#ciclo-de-vida-de-los-proyectos",
+    "title": "5  Proyectos en CEN",
+    "section": "",
+    "text": "Figura 5.1: Ciclo de vida de los proyectos del CEN: siete pasos del laboratorio de ideas, una decisión y seis pasos de gestión del portafolio.\n\n\n\n\n5.1.1 Etapa 1. Laboratorio de ideas (1–7)\nEl proceso comienza con un desafío o necesidad (1) y la recepción de la idea (2). Continúa con el análisis inicial (3), la maduración y cocreación (4), el perfilamiento de la iniciativa (5) y la formulación del proyecto (6). La etapa termina con la evaluación técnica y estratégica (7). Esta secuencia corresponde a la incubación de una iniciativa; por sí sola no acredita que exista un proyecto aprobado.\n\n\n5.1.2 Decisión entre las dos etapas\nTras la evaluación, se determina si la iniciativa pasa a proyecto. Si no pasa, se archiva o retorna para reformulación. Si pasa, entra en la ruta de gestión del portafolio, donde primero se prioriza (8) y luego se registra su ingreso (9). Por tanto, la decisión favorable y el ingreso al portafolio son momentos distintos del proceso.\n\n\n5.1.3 Etapa 2. Gestión del portafolio (8–13)\nLa segunda etapa comienza con priorización (8) e ingreso al portafolio (9). Continúa con planificación (10) y ejecución (11), y finaliza con seguimiento y control (12) y transferencia o cierre (13). La forma de documentar cada decisión y los instrumentos que se utilizarán todavía deben confirmarse.\nPara una eventual iniciativa CIT–CEN que llegue a esta etapa, ambas instituciones tendrían que precisar responsables, calendario, recursos, productos, validación y destinatarios de los resultados. Esa definición sigue siendo trabajo futuro: la terna de trabajo permanece en prefactibilidad interna y no consta que haya ingresado al laboratorio, superado la decisión o entrado al portafolio. Estado y trabajos futuros.",
+    "crumbs": [
+      "CEN",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Proyectos en CEN</span>"
+    ]
+  },
+  {
+    "objectID": "banco-ideas/index.html",
+    "href": "banco-ideas/index.html",
+    "title": "Banco de Ideas",
+    "section": "",
+    "text": "El banco preparado por el CIT reúne 15 propuestas exploratorias en tres grupos. La versión actual incorpora B4, agricultura de precisión. Es un insumo de preselección para responder al siguiente paso conversado el 27 de octubre: preparar tres ideas para el laboratorio de ideas del CEN. No son quince proyectos acordados ni el banco oficial del CEN.\n\n\n\nTemática\nPregunta de decisión\nIdeas\n\n\n\n\nA · Cambios del territorio\n¿Qué cambió, dónde y con qué implicancia?\nA1–A5\n\n\nB · Inventarios y segmentación\n¿Qué elementos existen y dónde faltan registros?\nB1–B5\n\n\nC · Riesgos y decisiones\n¿Dónde priorizar verificación o intervención?\nC1–C5\n\n\n\nLas duraciones del banco son estimaciones de pilotos acotados, contadas después de disponer de datos, permisos, contraparte y personal. No incluyen convenios, compras ni postulación a fondos. Los aportes del CEN son necesidades potenciales, sujetos a confirmación.",
+    "crumbs": [
+      "Banco de Ideas"
+    ]
+  },
+  {
+    "objectID": "banco-ideas/tematica-a.html",
+    "href": "banco-ideas/tematica-a.html",
+    "title": "6  Cambios del territorio",
+    "section": "",
+    "text": "6.1 Fichas individuales\nEsta línea compara escenas o series temporales para ubicar cambios relevantes para planificación y gestión ambiental. Las cinco ideas son propuestas preliminares del CIT.\nLas imágenes son referenciales y no muestran resultados de pilotos. Los aportes institucionales y plazos son posibilidades de trabajo, sujetas a datos, permisos y acuerdos.",
+    "crumbs": [
+      "Banco de Ideas",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Cambios del territorio</span>"
+    ]
+  },
+  {
+    "objectID": "banco-ideas/tematica-a.html#a1",
+    "href": "banco-ideas/tematica-a.html#a1",
+    "title": "6  Cambios del territorio",
+    "section": "6.2 A1. Expansión urbana y sellado del suelo",
+    "text": "6.2 A1. Expansión urbana y sellado del suelo\n\nDónde crece la ciudad y qué suelo permeable se pierde\n\n\n\n\n\n\n\nFigura 6.1: Imagen referencial de expansión urbana y sellado del suelo.\n\n\n\nLa propuesta busca detectar dónde el crecimiento urbano reemplaza suelo permeable en el borde de una ciudad y entregar polígonos de cambio para revisar planes reguladores, drenaje y servicios.\nEl CEN podría proporcionar y procesar una serie multiespectral de períodos regulares y comparables, con fechas y metadatos que permitan distinguir cambio persistente de estacionalidad. El CIT definiría el indicador junto con un municipio o gobierno regional, lo contrastaría con instrumentos de planificación y revisaría los falsos cambios. El aporte adicional del CEN frente a las fuentes abiertas aún debe demostrarse; la ficha de prefactibilidad propone una prueba concreta.\nLa complejidad estimada es media y el piloto tomaría 3–4 meses. El plazo se cuenta una vez disponibles datos, permisos, contraparte y personal.\nComo antecedente metodológico, véase mapeo multitemporal de superficies impermeables con imágenes ópticas y SAR.",
+    "crumbs": [
+      "Banco de Ideas",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Cambios del territorio</span>"
+    ]
+  },
+  {
+    "objectID": "banco-ideas/tematica-a.html#a2",
+    "href": "banco-ideas/tematica-a.html#a2",
+    "title": "6  Cambios del territorio",
+    "section": "6.3 A2. Pérdida, recuperación y fragmentación de bosque nativo",
+    "text": "6.3 A2. Pérdida, recuperación y fragmentación de bosque nativo\n\nCambios persistentes para orientar conservación y restauración\n\n\n\n\n\n\n\nFigura 6.2: Imagen referencial de pérdida, recuperación y fragmentación de bosque nativo.\n\n\n\nLa propuesta busca distinguir transiciones persistentes de bosque nativo, plantaciones y otros usos, con un reporte de fragmentación para orientar conservación o restauración.\nEl CEN podría facilitar un archivo óptico multianual y cómputo para analizar las series; en zonas nubladas sería útil evaluar datos SAR. El CIT definiría las clases ecológicas, reuniría cartografía histórica, diseñaría el muestreo de validación y se vincularía con una contraparte ambiental.\nLa complejidad estimada es alta y el piloto tomaría 4–6 meses; separar estacionalidad de cambio real es esencial. El plazo se cuenta una vez disponibles datos, permisos, contraparte y personal.\nComo antecedente metodológico, véase dinámica de bosque nativo y plantaciones en el sur de Chile.",
+    "crumbs": [
+      "Banco de Ideas",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Cambios del territorio</span>"
+    ]
+  },
+  {
+    "objectID": "banco-ideas/tematica-a.html#a3",
+    "href": "banco-ideas/tematica-a.html#a3",
+    "title": "6  Cambios del territorio",
+    "section": "6.4 A3. Dinámica de humedales y cuerpos de agua",
+    "text": "6.4 A3. Dinámica de humedales y cuerpos de agua\n\nVariación estacional y anomalías para la gestión hídrica\n\n\n\n\n\n\n\nFigura 6.3: Imagen referencial de dinámica de humedales y cuerpos de agua.\n\n\n\nLa propuesta busca medir contracción, expansión e inundación estacional de un humedal o conjunto de lagunas para apoyar gestión hídrica y conservación.\nEl CEN podría facilitar imágenes ópticas de estaciones secas y húmedas, capacidad para procesar series y, si la nubosidad lo requiere, datos SAR. El CIT delimitaría el sistema con especialistas, contrastaría resultados con caudales o registros de terreno y definiría criterios para alertar cambios anómalos.\nLa complejidad estimada es media y el piloto tomaría 3–4 meses. El plazo se cuenta una vez disponibles datos, permisos, contraparte y personal.\nComo antecedente metodológico, véase clasificación multitemporal de inundación estacional en humedales.",
+    "crumbs": [
+      "Banco de Ideas",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Cambios del territorio</span>"
+    ]
+  },
+  {
+    "objectID": "banco-ideas/tematica-a.html#a4",
+    "href": "banco-ideas/tematica-a.html#a4",
+    "title": "6  Cambios del territorio",
+    "section": "6.5 A4. Evolución de la línea de costa y ocupación del borde costero",
+    "text": "6.5 A4. Evolución de la línea de costa y ocupación del borde costero\n\nCambios costeros que ameritan revisión territorial\n\n\n\n\n\n\n\nFigura 6.4: Imagen referencial de evolución de la línea de costa y ocupación del borde costero.\n\n\n\nLa propuesta busca identificar tramos con retroceso, avance o grandes intervenciones recientes y generar un insumo de revisión para gestión costera; no sustituye una delimitación jurídica. Conecta con los usos potenciales de SHOA y concesiones marítimas mencionados en la reunión.\nEl CEN podría aportar un archivo óptico georreferenciado con fechas de adquisición y, para tramos críticos, imágenes de mayor resolución. El CIT seleccionaría los tramos, controlaría el efecto de marea y estación, compararía con cartografía existente y trabajaría con un usuario público.\nLa complejidad estimada es alta y el piloto tomaría 4–6 meses. El plazo se cuenta una vez disponibles datos, permisos, contraparte y personal.\nComo antecedente metodológico, véase evaluación de cambios costeros con Landsat y Sentinel-2.",
+    "crumbs": [
+      "Banco de Ideas",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Cambios del territorio</span>"
+    ]
+  },
+  {
+    "objectID": "banco-ideas/tematica-a.html#a5",
+    "href": "banco-ideas/tematica-a.html#a5",
+    "title": "6  Cambios del territorio",
+    "section": "6.6 A5. Persistencia de nieve y retroceso glaciar en una cuenca",
+    "text": "6.6 A5. Persistencia de nieve y retroceso glaciar en una cuenca\n\nSuperficie y persistencia observables en una cuenca andina\n\n\n\n\n\n\n\nFigura 6.5: Imagen referencial de persistencia de nieve y retroceso glaciar en una cuenca.\n\n\n\nLa propuesta busca comparar temporadas de nieve y límites de hielo en una cuenca para apoyar planificación hídrica. El piloto reportaría superficie y duración observables, sin convertirlas automáticamente en volumen de agua.\nEl CEN podría aportar series multiespectrales de alta montaña, escenas de fin de verano, cómputo y un modelo de elevación. El CIT elegiría la cuenca con un usuario, controlaría nubosidad y sombra, y contrastaría los resultados con inventarios y estaciones.\nLa complejidad estimada es media-alta y el piloto tomaría 3–5 meses. El plazo se cuenta una vez disponibles datos, permisos, contraparte y personal.\nComo antecedente metodológico, véase cambios glaciares en los Andes centrales con Landsat y Sentinel-2.",
+    "crumbs": [
+      "Banco de Ideas",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Cambios del territorio</span>"
+    ]
+  },
+  {
+    "objectID": "banco-ideas/tematica-b.html",
+    "href": "banco-ideas/tematica-b.html",
+    "title": "7  Inventarios y segmentación",
+    "section": "",
+    "text": "7.1 Fichas individuales\nEstas ideas buscan identificar objetos o coberturas y contrastarlos con catastros existentes. La resolución requerida cambia según el objeto: varios casos necesitan imágenes de alta o muy alta resolución que no están confirmadas como disponibles.\nLas imágenes son referenciales y no muestran resultados de pilotos. Los aportes institucionales y plazos son posibilidades sujetas a datos, permisos y acuerdos. B4 corresponde a la versión vigente de agricultura de precisión.",
+    "crumbs": [
+      "Banco de Ideas",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Inventarios y segmentación</span>"
+    ]
+  },
+  {
+    "objectID": "banco-ideas/tematica-b.html#b1",
+    "href": "banco-ideas/tematica-b.html#b1",
+    "title": "7  Inventarios y segmentación",
+    "section": "7.2 B1. Huellas de edificaciones en zonas con catastro incompleto",
+    "text": "7.2 B1. Huellas de edificaciones en zonas con catastro incompleto\n\nHuellas edificadas para actualizar información de exposición\n\n\n\n\n\n\n\nFigura 7.1: Imagen referencial de huellas de edificaciones en zonas con catastro incompleto.\n\n\n\nLa propuesta busca delimitar edificaciones en un sector urbano o rural para actualizar una capa de exposición y apoyar la planificación de servicios. Las detecciones se revisarían manualmente antes de usarlas como catastro.\nEl CEN podría facilitar imágenes ópticas de muy alta resolución, idealmente de 1 m o menos, y cómputo para entrenamiento e inferencia. El CIT seleccionaría el sector, prepararía etiquetas y validación local, y contrastaría los resultados con el catastro público y las necesidades municipales. Sentinel-2 sólo permitiría aproximar la extensión de asentamientos.\nLa complejidad estimada es alta y el piloto tomaría 4–6 meses. El plazo se cuenta una vez disponibles datos, permisos, contraparte y personal.\nComo antecedente metodológico, véase extracción de huellas de edificios desde imágenes de muy alta resolución.",
+    "crumbs": [
+      "Banco de Ideas",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Inventarios y segmentación</span>"
+    ]
+  },
+  {
+    "objectID": "banco-ideas/tematica-b.html#b2",
+    "href": "banco-ideas/tematica-b.html#b2",
+    "title": "7  Inventarios y segmentación",
+    "section": "7.3 B2. Caminos secundarios y conectividad rural",
+    "text": "7.3 B2. Caminos secundarios y conectividad rural\n\nConectividad rural y tramos viales que faltan en el catastro\n\n\n\n\n\n\n\nFigura 7.2: Imagen referencial de caminos secundarios y conectividad rural.\n\n\n\nLa propuesta busca identificar tramos viales ausentes o desactualizados y verificar continuidad hacia localidades, servicios y rutas de evacuación.\nEl CEN podría facilitar imágenes de alta o muy alta resolución, con fechas y ángulos adecuados, además de cómputo para segmentación. El CIT priorizaría territorios, integraría la red vial oficial, verificaría la continuidad topológica y validaría los tramos con actores locales.\nLa complejidad estimada es alta y el piloto tomaría 4–6 meses; vegetación, sombras y puentes pueden generar interrupciones falsas. El plazo se cuenta una vez disponibles datos, permisos, contraparte y personal.\nComo antecedente metodológico, véase extracción de caminos con guía multiespectral.",
+    "crumbs": [
+      "Banco de Ideas",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Inventarios y segmentación</span>"
+    ]
+  },
+  {
+    "objectID": "banco-ideas/tematica-b.html#b3",
+    "href": "banco-ideas/tematica-b.html#b3",
+    "title": "7  Inventarios y segmentación",
+    "section": "7.4 B3. Cobertura arbórea urbana",
+    "text": "7.4 B3. Cobertura arbórea urbana\n\nCobertura de copas para orientar infraestructura verde\n\n\n\n\n\n\n\nFigura 7.3: Imagen referencial de cobertura arbórea urbana.\n\n\n\nLa propuesta busca delimitar copas y estimar cobertura arbórea por barrio para orientar mantención y nuevas áreas verdes. El entregable sería cobertura, no un conteo fiable de árboles individuales si la imagen es demasiado gruesa.\nEl CEN podría aportar imágenes ópticas submétricas o cercanas a 1 m y capacidad para procesar mosaicos. El CIT definiría las unidades barriales, levantaría muestras de campo, controlaría el efecto de las sombras y vincularía el producto con planes municipales.\nLa complejidad estimada es media-alta y el piloto tomaría 3–5 meses. El plazo se cuenta una vez disponibles datos, permisos, contraparte y personal.\nComo antecedente metodológico, véase mapeo de copas urbanas con imágenes satelitales multitemporales de alta resolución.",
+    "crumbs": [
+      "Banco de Ideas",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Inventarios y segmentación</span>"
+    ]
+  },
+  {
+    "objectID": "banco-ideas/tematica-b.html#b4",
+    "href": "banco-ideas/tematica-b.html#b4",
+    "title": "7  Inventarios y segmentación",
+    "section": "7.5 B4. Agricultura de precisión",
+    "text": "7.5 B4. Agricultura de precisión\n\nZonas de manejo para decisiones de fertilización y riego por sector\n\n\n\n\n\n\n\nFigura 7.4: Imagen referencial de cultivos para la idea de agricultura de precisión.\n\n\n\nLa propuesta busca delimitar zonas de manejo dentro de predios según el vigor y la variabilidad del cultivo. El resultado orientaría el muestreo en terreno y decisiones de fertilización o riego por sector.\nEl CEN podría aportar series multiespectrales, capacidad de cómputo e imágenes de mayor resolución cuando el tamaño del predio lo exija. El CIT identificaría predios piloto, integraría datos agronómicos, validaría los resultados en campo y dialogaría con productores.\nLa complejidad estimada es media-alta y el piloto tomaría 3–5 meses. El plazo se cuenta una vez disponibles predio, datos, permisos, contraparte y personal.\nEsta propuesta aún no incluye un caso científico específico.",
+    "crumbs": [
+      "Banco de Ideas",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Inventarios y segmentación</span>"
+    ]
+  },
+  {
+    "objectID": "banco-ideas/tematica-b.html#b5",
+    "href": "banco-ideas/tematica-b.html#b5",
+    "title": "7  Inventarios y segmentación",
+    "section": "7.6 B5. Depósitos mineros y huellas de faenas",
+    "text": "7.6 B5. Depósitos mineros y huellas de faenas\n\nGrandes depósitos y cambios superficiales para focalizar inspección\n\n\n\n\n\n\n\nFigura 7.5: Imagen referencial de depósitos mineros y huellas de faenas.\n\n\n\nLa propuesta busca identificar grandes depósitos de material minero y cambios de superficie para focalizar inspección y planificación ambiental, sin inferir estabilidad física o cumplimiento normativo desde la imagen.\nEl CEN podría facilitar mosaicos multiespectrales del norte, series recientes, cómputo e imágenes de mayor resolución para confirmar bordes. El CIT definiría una taxonomía territorial, contrastaría inventarios públicos, diseñaría muestras independientes y buscaría una contraparte ambiental o regional.\nLa complejidad estimada es media-alta y el piloto tomaría 3–5 meses. El plazo se cuenta una vez disponibles datos, permisos, contraparte y personal.\nComo antecedente metodológico, véase detección de depósitos mineros con Sentinel-2 e IA.",
+    "crumbs": [
+      "Banco de Ideas",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Inventarios y segmentación</span>"
+    ]
+  },
+  {
+    "objectID": "banco-ideas/tematica-c.html",
+    "href": "banco-ideas/tematica-c.html",
+    "title": "8  Riesgos y decisiones territoriales",
+    "section": "",
+    "text": "8.1 Fichas individuales\nEstas propuestas combinan observación terrestre con exposición, vulnerabilidad o necesidades de gestión. Un mapa de imagen es un insumo para verificación y decisión, no una constatación automática de impacto.\nLas imágenes son referenciales y no muestran resultados de pilotos. Los aportes institucionales y plazos son posibilidades de trabajo, sujetas a datos, permisos y acuerdos.",
+    "crumbs": [
+      "Banco de Ideas",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Riesgos y decisiones territoriales</span>"
+    ]
+  },
+  {
+    "objectID": "banco-ideas/tematica-c.html#c1",
+    "href": "banco-ideas/tematica-c.html#c1",
+    "title": "8  Riesgos y decisiones territoriales",
+    "section": "8.2 C1. Severidad de incendios y activos potencialmente afectados",
+    "text": "8.2 C1. Severidad de incendios y activos potencialmente afectados\n\nObservaciones oportunas, combustible y activos para priorizar verificación\n\n\n\n\n\n\n\nFigura 8.1: Imagen referencial de severidad de incendios y activos potencialmente afectados.\n\n\n\nLa propuesta busca integrar observaciones disponibles durante un incendio con información previa de vegetación o combustible potencial y de infraestructura expuesta. Después del evento, produciría un mapa de cambio y severidad de vegetación para priorizar verificación y recuperación. Focos activos, severidad y daño material son productos distintos. Se formularía como complemento del trabajo de emergencias del CEN.\nEl CEN podría aportar imágenes ópticas previas y posteriores, las observaciones actualizables disponibles durante la emergencia y un flujo que registre su latencia real. El CIT reuniría capas de combustible e infraestructura, interpretaría la severidad ecológica, obtendría muestras de campo y acordaría criterios de prioridad con el usuario. La ficha de prefactibilidad detalla cómo probarlo con un incendio histórico antes de prometer uso operativo.\nLa complejidad estimada es media. El diseño y la validación del piloto tomarían 3–4 meses; la latencia operativa se estudiaría aparte. El plazo se cuenta una vez disponibles datos, permisos, contraparte y personal.\nComo antecedente metodológico, véase modelación de severidad del incendio 2016–17 con Sentinel-2.",
+    "crumbs": [
+      "Banco de Ideas",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Riesgos y decisiones territoriales</span>"
+    ]
+  },
+  {
+    "objectID": "banco-ideas/tematica-c.html#c2",
+    "href": "banco-ideas/tematica-c.html#c2",
+    "title": "8  Riesgos y decisiones territoriales",
+    "section": "8.3 C2. Inundación observada y exposición de infraestructura",
+    "text": "8.3 C2. Inundación observada y exposición de infraestructura\n\nExtensión observada y exposición para orientar visitas\n\n\n\n\n\n\n\nFigura 8.2: Imagen referencial de agua sobre terreno agrícola; no documenta una inundación específica.\n\n\n\nLa propuesta busca combinar extensión observada de una crecida con caminos, edificaciones y servicios para ordenar visitas de verificación. También podría complementar, sin duplicar, la línea de emergencias del CEN.\nEl CEN podría aportar pares SAR anteriores y contemporáneos al evento, capacidad de procesamiento o imágenes ópticas cuando el cielo lo permita; habría que comprobar la latencia real de adquisición. El CIT integraría capas de infraestructura, analizaría exposición, diseñaría validación externa y acordaría un protocolo con el usuario de emergencias.\nLa complejidad estimada es alta. El piloto metodológico tomaría 4–6 meses y no implica una respuesta operativa en horas. El plazo se cuenta una vez disponibles datos, permisos, contraparte y personal.\nComo antecedente metodológico, véase marco de asignación de recursos con Sentinel-1 y exposición de edificios/población.",
+    "crumbs": [
+      "Banco de Ideas",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Riesgos y decisiones territoriales</span>"
+    ]
+  },
+  {
+    "objectID": "banco-ideas/tematica-c.html#c3",
+    "href": "banco-ideas/tematica-c.html#c3",
+    "title": "8  Riesgos y decisiones territoriales",
+    "section": "8.4 C3. Deslizamientos y cortes potenciales de conectividad",
+    "text": "8.4 C3. Deslizamientos y cortes potenciales de conectividad\n\nCicatrices recientes y posibles cortes de conectividad\n\n\n\n\n\n\n\nFigura 8.3: Imagen referencial de deslizamientos y cortes potenciales de conectividad.\n\n\n\nLa propuesta busca detectar cicatrices recientes en laderas y cruzarlas con caminos y localidades para priorizar inspección. Es un tamizaje: la imagen no determina por sí sola estabilidad de taludes ni peligro futuro.\nEl CEN podría facilitar imágenes anteriores y posteriores al evento, escenas de alta resolución para movimientos pequeños y cómputo para mosaicos. El CIT integraría un modelo de terreno y la red vial, curaría ejemplos, coordinaría validación experta y definiría umbrales de alerta.\nLa complejidad estimada es alta y el piloto tomaría 4–6 meses. El plazo se cuenta una vez disponibles datos, permisos, contraparte y personal.\nComo antecedente metodológico, véase inventario automático de deslizamientos en los Andes patagónicos.",
+    "crumbs": [
+      "Banco de Ideas",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Riesgos y decisiones territoriales</span>"
+    ]
+  },
+  {
+    "objectID": "banco-ideas/tematica-c.html#c4",
+    "href": "banco-ideas/tematica-c.html#c4",
+    "title": "8  Riesgos y decisiones territoriales",
+    "section": "8.5 C4. Barrios prioritarios ante calor urbano",
+    "text": "8.5 C4. Barrios prioritarios ante calor urbano\n\nBarrios donde evaluar sombra y arbolado\n\n\n\n\n\n\n\nFigura 8.4: Imagen referencial de barrios prioritarios ante calor urbano.\n\n\n\nLa propuesta busca combinar temperatura superficial, cobertura verde y vulnerabilidad social para proponer zonas donde evaluar sombra o arbolado. La temperatura de superficie no equivale directamente a temperatura del aire ni a riesgo sanitario individual.\nEl CEN podría aportar imágenes ópticas para caracterizar cobertura. Para estimar temperatura superficial haría falta una fuente térmica externa, como Landsat, si el centro no dispone de un sensor adecuado. El CIT integraría indicadores sociodemográficos, criterios de equidad y diálogo municipal para evaluar lugares factibles.\nLa complejidad estimada es media-alta y el piloto tomaría 4–5 meses. El plazo se cuenta una vez disponibles datos, permisos, contraparte y personal.\nComo antecedente metodológico, véase asignación de arbolado con datos de copa y calor urbano.",
+    "crumbs": [
+      "Banco de Ideas",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Riesgos y decisiones territoriales</span>"
+    ]
+  },
+  {
+    "objectID": "banco-ideas/tematica-c.html#c5",
+    "href": "banco-ideas/tematica-c.html#c5",
+    "title": "8  Riesgos y decisiones territoriales",
+    "section": "8.6 C5. Estrés hídrico de áreas agrícolas y gestión de riego",
+    "text": "8.6 C5. Estrés hídrico de áreas agrícolas y gestión de riego\n\nAnomalías agrícolas para orientar gestión del riego\n\n\n\n\n\n\n\nFigura 8.5: Imagen referencial de estrés hídrico de áreas agrícolas y gestión de riego.\n\n\n\nLa propuesta busca detectar anomalías de vigor y demanda hídrica en una zona agrícola para orientar visitas y conversación con regantes. No se deducirían extracciones efectivas ni derechos de agua solo desde el satélite; la estimación de evapotranspiración requeriría meteorología y validación.\nEl CEN podría aportar series multiespectrales de temporada, cómputo y productos complementarios. El CIT delimitaría una cuenca y cultivos con usuarios, integraría información climática e hídrica, obtendría mediciones de contraste y traduciría los resultados en indicadores de gestión.\nLa complejidad estimada es alta y el piloto tomaría 4–6 meses. El plazo se cuenta una vez disponibles datos, permisos, contraparte y personal.\nComo antecedente metodológico, véase coeficientes de cultivo y requerimientos de riego en la cuenca del Maipo.",
+    "crumbs": [
+      "Banco de Ideas",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Riesgos y decisiones territoriales</span>"
+    ]
+  },
+  {
+    "objectID": "evaluacion/index.html",
+    "href": "evaluacion/index.html",
+    "title": "Evaluación de Ideas",
+    "section": "",
+    "text": "Ideas priorizadas para prefactibilidad\nLa evaluación interna del CIT presenta la matriz de decisión vigente para la terna A1–B3–C1. Resultados explica la elección, sus condiciones y las alternativas. Esta revisión no sustituye la evaluación técnica y estratégica que aplica el CEN a las iniciativas ingresadas a su ciclo.\nLa terna de trabajo expresada en el voto es A1, B3 y C1, una idea por temática. Su estado es prefactibilidad condicionada: A1 y C1 deben demostrar un aporte diferencial del CEN, y B3 necesita imágenes de resolución adecuada y muestras independientes. La recomendación analítica previa B3/B5/C2 permanece visible en Resultados para comparar los fundamentos de ambas decisiones.\nImágenes referenciales; no representan resultados de pilotos.",
+    "crumbs": [
+      "Evaluación de Ideas"
+    ]
+  },
+  {
+    "objectID": "evaluacion/index.html#ideas-priorizadas-para-prefactibilidad",
+    "href": "evaluacion/index.html#ideas-priorizadas-para-prefactibilidad",
+    "title": "Evaluación de Ideas",
+    "section": "",
+    "text": "A1 · Expansión urbana    B3 · Cobertura arbórea urbana    C1 · Incendios, combustible y exposición",
+    "crumbs": [
+      "Evaluación de Ideas"
+    ]
+  },
+  {
+    "objectID": "evaluacion/criterios.html",
+    "href": "evaluacion/criterios.html",
+    "title": "9  Criterios",
+    "section": "",
+    "text": "La terna A1, B3 y C1 se priorizó para desarrollar fichas de prefactibilidad. En esta ronda se buscó una idea de cada temática y se consideraron las preferencias expresadas por la dirección del CIT. Esa composición expresa interés de cartera; no demuestra por sí misma viabilidad técnica ni aprobación del CEN. La matriz vigente aplica los siguientes criterios de forma cualitativa.\n\n\n\n\n\n\n\n\nCriterio\nPregunta de decisión\nEvidencia requerida\n\n\n\n\nProblema y usuario\n¿Qué decisión territorial concreta mejorará y quién usará el resultado?\nInstitución usuaria, territorio, unidad de análisis y decisión documentados\n\n\nAporte conjunto CIT–CEN\n¿Qué aporta cada institución y qué mejora respecto de un trabajo que podría hacer el CIT con fuentes abiertas?\nDatos, procesamiento o especialistas confirmados por el CEN; tareas territoriales y validación definidas por el CIT\n\n\nDatos y oportunidad\n¿La resolución, periodicidad y latencia permiten responder la pregunta?\nPara A1, serie regular comparable; para B3, imagen cercana a 1 m; para C1, adquisición y entrega oportunas, con zonas no observables registradas\n\n\nValidación y aporte académico\n¿Cómo se comprobará el resultado y qué se aprenderá frente a una línea base?\nMuestra independiente, método comparativo, medidas de error e incertidumbre\n\n\nViabilidad de ejecución\n¿Pueden acordarse recursos, permisos y un alcance realizable?\nUsuario, licencias, responsables, calendario y presupuesto documentados\n\n\n\nEl interés directivo y el equilibrio entre temáticas definieron qué fichas estudiar primero. Para convertir cualquiera de ellas en propuesta conjunta se deben satisfacer las condiciones de problema, colaboración, datos, validación y recursos. A1 y C1 requieren especial atención al aporte diferencial del CEN. Las condiciones se registran como pendientes mientras no exista confirmación; no se les asignan puntajes numéricos sin evidencia.",
+    "crumbs": [
+      "Evaluación de Ideas",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Criterios</span>"
+    ]
+  },
+  {
+    "objectID": "evaluacion/matriz.html",
+    "href": "evaluacion/matriz.html",
+    "title": "10  Matriz de decisión",
+    "section": "",
+    "text": "10.1 Matriz vigente de prefactibilidad\nLa decisión vigente es desarrollar A1, B3 y C1 como fichas de prefactibilidad, una idea por temática según el voto incorporado en diciembre de 2026. «Priorizada» significa que la idea merece una prueba de alcance, datos y colaboración; no equivale a un proyecto aprobado ni a un puntaje técnico nuevo. Los criterios que se revisan son problema y usuario, aporte diferencial del CEN, imágenes y validación, e interés de cartera. Definiciones de los criterios.\nLa columna «Interés de cartera» registra preferencias, no calidad técnica. Para A1 y C1 todavía debe demostrarse que la colaboración con el CEN mejora el resultado respecto de un trabajo realizado solo por el CIT. Los valores de imágenes, permisos, usuarios, presupuesto y dedicaciones todavía no están confirmados. Ninguna alternativa reemplaza automáticamente a una priorizada: la sustitución requiere comparar fichas con el mismo alcance y criterios.",
+    "crumbs": [
+      "Evaluación de Ideas",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Matriz de decisión</span>"
+    ]
+  },
+  {
+    "objectID": "evaluacion/matriz.html#matriz-vigente",
+    "href": "evaluacion/matriz.html#matriz-vigente",
+    "title": "10  Matriz de decisión",
+    "section": "",
+    "text": "Idea\nInterés de cartera\nAporte CIT–CEN por demostrar\nDato y prueba decisiva\nEstado actual\n\n\n\n\nA1 Expansión urbana\nVoto; prioridad alta de una dirección; grupo A\nEl CIT define decisión municipal y valida; el CEN tendría que aportar una serie procesada o datos que mejoren una solución con fuentes abiertas\nComposiciones de períodos regulares y comparables, referencia independiente y comparación con una línea base pública\nPriorizada para prefactibilidad; aporte CEN pendiente\n\n\nB3 Arbolado urbano\nVoto; prioridad alta de una dirección y destacada por Marcela; grupo B\nEl CIT define barrios, muestras y uso municipal; el CEN podría aportar imágenes finas, procesamiento y especialistas\nImagen submétrica o cercana a 1 m, permisos y muestras independientes por barrio\nPriorizada para prefactibilidad; datos pendientes\n\n\nC1 Incendios\nVoto; prioridad alta de una dirección; grupo C\nEl CIT integra combustible potencial, infraestructura y usuario; el CEN tendría que demostrar actualización útil y complementar su línea de emergencias\nCaso retrospectivo con hora de adquisición y entrega, cobertura, referencias de campo y validación de severidad y exposición\nPriorizada para prefactibilidad; aporte y latencia pendientes\n\n\nB5 Depósitos mineros\nPrioridad alta de una dirección\nInventario y usuario para botaderos de estériles y lixiviación\nImágenes de contraste y validación entre faenas\nComparador técnico; su ingreso sustituiría la regla de una idea por temática y requeriría nueva decisión\n\n\nC2 Inundación\nPrioridad alta de una dirección y destacada por Marcela\nCruce de agua observada con infraestructura y usuario de emergencias\nEvento con escenas SAR útiles y referencia independiente\nAlternativa si C1 no demuestra oportunidad y aporte conjunto\n\n\nB2 Caminos rurales\nSegunda prioridad de una dirección y destacada por Marcela\nActualización vial y análisis de conectividad con contraparte territorial\nImagen fina, red vial fechada y verificación topológica\nAlternativa si B3 no dispone de imágenes y validación",
+    "crumbs": [
+      "Evaluación de Ideas",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Matriz de decisión</span>"
+    ]
+  },
+  {
+    "objectID": "evaluacion/matriz.html#ideas-que-permanecen-en-el-banco",
+    "href": "evaluacion/matriz.html#ideas-que-permanecen-en-el-banco",
+    "title": "10  Matriz de decisión",
+    "section": "10.2 Ideas que permanecen en el banco",
+    "text": "10.2 Ideas que permanecen en el banco\nLas otras nueve propuestas no quedan técnicamente descalificadas. Su estado actual responde a la composición de la terna y a la información disponible, no a una nueva evaluación negativa.\n\n\n\nIdea\nSituación en esta ronda\n\n\n\n\nA2 Bosque nativo\nOpción del grupo A para revisar si A1 no supera prefactibilidad.\n\n\nA3 Humedales y agua\nSegunda prioridad de una dirección; falta definir un alcance conjunto.\n\n\nA4 Línea de costa\nParte de la sugerencia inicial; no figura en la terna vigente.\n\n\nA5 Nieve y glaciares\nSin preferencia expresada para esta ronda.\n\n\nB1 Edificaciones\nSin preferencia expresada para esta ronda.\n\n\nB4 Agricultura de precisión\nLa prioridad asociada al identificador debe confirmarse tras el cambio de contenido de la idea.\n\n\nC3 Deslizamientos\nMencionada por Marcela; alternativa futura si se define un caso verificable.\n\n\nC4 Calor urbano\nPrioridad alta de una dirección; falta formular un aporte diferencial del CEN.\n\n\nC5 Estrés hídrico y riego\nMencionada por Marcela; requiere usuario, predios y mediciones de contraste.",
+    "crumbs": [
+      "Evaluación de Ideas",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Matriz de decisión</span>"
+    ]
+  },
+  {
+    "objectID": "evaluacion/resultados.html",
+    "href": "evaluacion/resultados.html",
+    "title": "11  Resultados",
+    "section": "",
+    "text": "11.1 Decisión vigente\nLa matriz de decisión actual prioriza A1 Expansión urbana, B3 Arbolado urbano y C1 Incendios para desarrollar fichas de prefactibilidad. La elección recoge el voto por una idea de cada temática y los requisitos de imagen expresados para cada una. No constituye aprobación de proyectos ni confirma datos, recursos o aportes del CEN.\nA1 y C1 incorporan necesidades de procesamiento y oportunidad de imágenes que podrían justificar una colaboración, pero ese valor adicional aún debe probarse. B3 concentra interés de ambas direcciones y también depende de imágenes finas todavía no confirmadas. No se han asignado puntajes numéricos sin evidencia.",
+    "crumbs": [
+      "Evaluación de Ideas",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Resultados</span>"
+    ]
+  },
+  {
+    "objectID": "evaluacion/resultados.html#decisión-vigente",
+    "href": "evaluacion/resultados.html#decisión-vigente",
+    "title": "11  Resultados",
+    "section": "",
+    "text": "Idea priorizada\nResultado esperado de la prefactibilidad\nCondición para avanzar a propuesta conjunta\n\n\n\n\nA1\nDefinir una serie de períodos regulares y comparables para detectar expansión y sellado persistentes\nMunicipio y territorio, escenas útiles, validación independiente y mejora demostrable frente a un producto o flujo con fuentes abiertas\n\n\nB3\nDelimitar copas y estimar cobertura arbórea por barrio con incertidumbre\nImágenes submétricas o cercanas a 1 m, permisos de uso, muestras independientes y usuario municipal\n\n\nC1\nProbar en un incendio histórico observaciones oportunas, combustible potencial e infraestructura expuesta\nMedir latencia y cobertura, contrastar focos y severidad, y acordar utilidad y complementariedad con la línea de emergencias del CEN",
+    "crumbs": [
+      "Evaluación de Ideas",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Resultados</span>"
+    ]
+  },
+  {
+    "objectID": "evaluacion/resultados.html#fundamento-de-la-selección",
+    "href": "evaluacion/resultados.html#fundamento-de-la-selección",
+    "title": "11  Resultados",
+    "section": "11.2 Fundamento de la selección",
+    "text": "11.2 Fundamento de la selección\nA1 responde al interés por imágenes de períodos regulares. El objetivo es evitar que una comparación de dos fechas confunda suelo desnudo temporal o estacionalidad con urbanización persistente. El seguimiento semestral de asentamientos de la ESA sirve como línea de comparación: un piloto local solo se justifica si añade una decisión municipal y validación que ese producto no ofrece por sí mismo.\nB3 requiere imágenes de alta resolución para medir cobertura de copas, no solamente presencia general de vegetación. Su principal fortaleza en la decisión es reunir el voto de la terna y el interés de ambas direcciones. El estudio de Chen y colaboradores respalda una comparación metodológica con imágenes finas, pero no acredita disponibilidad de escenas para una comuna chilena.\nC1 necesita actualización útil durante una emergencia y capas de dos tipos de materialidad: vegetación o combustible potencial e infraestructura expuesta. Las detecciones de NASA FIRMS son una fuente cercana al tiempo de observación; no equivalen a vigilancia continua, perímetro exacto ni daño confirmado. El boletín estacional de la DMC sitúa la temporada 2026–2027 bajo El Niño y advierte que los días críticos dependen del tiempo local. Por ello, el primer resultado debe ser un ensayo retrospectivo de calidad y latencia, antes de prometer operación en emergencias.",
+    "crumbs": [
+      "Evaluación de Ideas",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Resultados</span>"
+    ]
+  },
+  {
+    "objectID": "evaluacion/resultados.html#alternativas-y-evolución",
+    "href": "evaluacion/resultados.html#alternativas-y-evolución",
+    "title": "11  Resultados",
+    "section": "11.3 Alternativas y evolución",
+    "text": "11.3 Alternativas y evolución\nLa elección de una idea por temática es un criterio de composición de esta cartera, no una conclusión técnica sobre las quince opciones. Si A1 no demuestra un aporte conjunto, habrá que volver a comparar las ideas del grupo A, incluida A2 Bosque nativo. B2 Caminos rurales es alternativa del grupo B si B3 no obtiene imágenes y muestras. C2 Inundación e infraestructura es alternativa del grupo C si C1 no demuestra oportunidad y valor institucional. B5 Depósitos mineros conserva interés directivo y un antecedente metodológico chileno, pero incorporarla en lugar de A1 produciría dos ideas del grupo B y requeriría revisar expresamente la regla de composición.\n\n\n\n\n\n\n\n\nMomento\nTerna considerada\nAlcance\n\n\n\n\n5 de noviembre de 2026\nA4, B5, C5\nSugerencia exploratoria\n\n\n23 de noviembre de 2026\nA2, B5, C2\nTerna preliminar considerada durante la revisión de ideas\n\n\nRevisión inicial del 15 de diciembre de 2026\nB3, B5, C2\nRecomendación analítica por interés y factibilidad preliminar\n\n\nVoto incorporado a la revisión\nA1, B3, C1\nTerna vigente para prefactibilidad, una idea por temática\n\n\n\nLa primera dirección había señalado alta prioridad para A1, B3, B5, C1, C2 y C4, y segunda prioridad para A3 y B2. Marcela destacó B2, B3 y C2, y también consideró C3 y C5. Estas preferencias se registran como interés, no como calificación técnica. La prioridad antes asociada al identificador B4 necesita confirmación porque su contenido vigente es agricultura de precisión.\nAntes de presentar la terna al CEN deben definirse usuario, territorio, imágenes, permisos, referencias independientes, responsabilidades, presupuesto y aporte verificable de ambas instituciones. La matriz vigente muestra las condiciones y alternativas de la decisión actual.",
+    "crumbs": [
+      "Evaluación de Ideas",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Resultados</span>"
+    ]
+  },
+  {
+    "objectID": "seleccionadas/index.html",
+    "href": "seleccionadas/index.html",
+    "title": "Ideas Seleccionadas",
+    "section": "",
+    "text": "«Seleccionadas» es el nombre de esta sección del libro; A1, B3 y C1 son ideas priorizadas para prefactibilidad interna, no proyectos aprobados por el CEN. El resultado vigente propone una idea de cada temática con requisitos de imagen diferenciados. La matriz de decisión muestra las condiciones actuales de la terna y las alternativas que permanecen en el banco.\nLas tres fichas siguen una secuencia común: decisión territorial, insumos, método comparativo, resultados, colaboración y juicio de evaluación. A1 exige imágenes de períodos regulares y comparables; B3, alta resolución; C1, oportunidad de actualización, vegetación o combustible potencial e infraestructura expuesta. Usuario, territorio, calendario, dedicación, datos y permisos siguen por definir.\nNo existe un presupuesto que permita estimar costos por idea. El posible aporte del CEN se limita a insumos, especialistas y tiempo de procesamiento, sujeto a disponibilidad y autorización; no se considera un aporte monetario. La terna debe demostrar valor conjunto antes de ingresar al proceso institucional del CEN.",
+    "crumbs": [
+      "Ideas Seleccionadas"
+    ]
+  },
+  {
+    "objectID": "seleccionadas/idea-1.html",
+    "href": "seleccionadas/idea-1.html",
+    "title": "12  A1 · Expansión urbana",
+    "section": "",
+    "text": "12.1 1. Resumen ejecutivo\nSeguimiento periódico del crecimiento urbano y el sellado del suelo\nEl crecimiento urbano puede reemplazar suelos permeables antes de que los instrumentos de planificación y los catastros reflejen el cambio. Se propone una serie satelital de períodos regulares y comparables para identificar nuevas superficies construidas o selladas en el borde de una ciudad. El producto apoyaría la revisión municipal de drenaje, servicios y uso del suelo. La idea se incorpora a la terna de trabajo por el voto expresado en la revisión de prioridades; su avance como proyecto conjunto depende de demostrar un aporte adicional del CEN.",
+    "crumbs": [
+      "Ideas Seleccionadas",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>A1 · Expansión urbana</span>"
+    ]
+  },
+  {
+    "objectID": "seleccionadas/idea-1.html#problema-objetivo-y-alcance",
+    "href": "seleccionadas/idea-1.html#problema-objetivo-y-alcance",
+    "title": "12  A1 · Expansión urbana",
+    "section": "12.2 2. Problema, objetivo y alcance",
+    "text": "12.2 2. Problema, objetivo y alcance\nLa decisión concreta es dónde verificar cambios recientes del suelo y revisar su relación con infraestructura y planificación. La comuna, el período histórico, el tamaño mínimo de cambio y el usuario aún deben definirse. Se propone construir composiciones ópticas de intervalos regulares, con comparación entre temporadas equivalentes para no confundir estacionalidad con urbanización. Una frecuencia anual homóloga puede ser la línea base; una periodicidad más corta solo tendría sentido si las escenas útiles y el tamaño de los cambios la justifican.\nLa pregunta académica es si una serie regular, controlada por estacionalidad y validada localmente, reduce los falsos cambios frente a comparar dos fechas aisladas. El resultado será un mapa de cambio observable de cobertura y sellado potencial, no una medición legal del uso de suelo ni una prueba de impermeabilidad hidráulica de cada parcela. El World Settlement Footprint Tracker de la ESA ya ofrece un antecedente de expansión de asentamientos con actualizaciones semestrales; el piloto deberá justificar qué agrega para una decisión local.",
+    "crumbs": [
+      "Ideas Seleccionadas",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>A1 · Expansión urbana</span>"
+    ]
+  },
+  {
+    "objectID": "seleccionadas/idea-1.html#requerimientos-e-insumos",
+    "href": "seleccionadas/idea-1.html#requerimientos-e-insumos",
+    "title": "12  A1 · Expansión urbana",
+    "section": "12.3 3. Requerimientos e insumos",
+    "text": "12.3 3. Requerimientos e insumos\nSe requieren series Sentinel-2 de reflectancia superficial, fechas y metadatos comparables, máscaras de nubes y sombras, límites urbanos y capas municipales de drenaje y servicios. Imágenes más finas, fechadas y con permiso de uso, o inspección en terreno, permitirán comprobar una muestra de cambios. En áreas heterogéneas, la resolución de 10 m puede mezclar techos, pavimento, vegetación y suelo desnudo; el tamaño mínimo detectable debe establecerse antes de la evaluación.\nLa existencia de series públicas está documentada, pero no se han comprobado aún cobertura útil para la ciudad elegida, imágenes de referencia, acceso municipal ni derechos de publicación de datos derivados. El CEN podría aportar archivo organizado, procesamiento periódico, control geométrico e imágenes de contraste de mayor resolución; ese aporte debe acordarse y verificarse, porque una comparación básica con datos abiertos también puede hacerla el CIT.",
+    "crumbs": [
+      "Ideas Seleccionadas",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>A1 · Expansión urbana</span>"
+    ]
+  },
+  {
+    "objectID": "seleccionadas/idea-1.html#método-y-validación",
+    "href": "seleccionadas/idea-1.html#método-y-validación",
+    "title": "12  A1 · Expansión urbana",
+    "section": "12.4 4. Método y validación",
+    "text": "12.4 4. Método y validación\nSe delimitará el borde urbano y se generarán composiciones de fechas homólogas. Tras armonizar geometría y reflectancia, se estimarán clases de cobertura y cambios persistentes. Se separarán construcción y sellado potencial de suelo desnudo temporal, extracción, cosecha y otras superficies confundibles. La línea base será una comparación de dos fechas; la serie regular deberá mostrar una mejora medible frente a ella y frente a un producto de asentamientos disponible.\nSe reservarán áreas completas para validación independiente, sin compartir parcelas vecinas entre entrenamiento y prueba. Se reportarán precisión y exhaustividad del cambio, error de superficie e incertidumbre por tipo de borde urbano y tamaño de objeto. Las manchas detectadas se cruzarán con planes, redes de drenaje o servicios como señal para inspección, no como diagnóstico automático de incumplimiento o capacidad insuficiente.",
+    "crumbs": [
+      "Ideas Seleccionadas",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>A1 · Expansión urbana</span>"
+    ]
+  },
+  {
+    "objectID": "seleccionadas/idea-1.html#resultados-esperados",
+    "href": "seleccionadas/idea-1.html#resultados-esperados",
+    "title": "12  A1 · Expansión urbana",
+    "section": "12.5 5. Resultados esperados",
+    "text": "12.5 5. Resultados esperados\nEntregable: serie fechada, mapa de nuevas superficies selladas potenciales, polígonos para verificación y reporte de exactitud. Uso: orientar revisión municipal de cambios, drenaje y servicios. Aporte académico: medir cuánto mejora la persistencia temporal la distinción entre urbanización y cambios transitorios, y documentar el límite de resolución para objetos pequeños.",
+    "crumbs": [
+      "Ideas Seleccionadas",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>A1 · Expansión urbana</span>"
+    ]
+  },
+  {
+    "objectID": "seleccionadas/idea-1.html#viabilidad-y-colaboración",
+    "href": "seleccionadas/idea-1.html#viabilidad-y-colaboración",
+    "title": "12  A1 · Expansión urbana",
+    "section": "12.6 6. Viabilidad y colaboración",
+    "text": "12.6 6. Viabilidad y colaboración\nEl CIT definiría la pregunta territorial con el municipio, integraría planificación y servicios, y diseñaría la muestra de validación. El CEN podría mantener el flujo de imágenes, aportar especialistas y procesar las series a escala, sujeto a autorización. El alcance conjunto solo se justifica si ese flujo o una fuente de mayor resolución ofrece una ventaja verificable. Presupuesto, personal y calendario siguen sin acordar.",
+    "crumbs": [
+      "Ideas Seleccionadas",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>A1 · Expansión urbana</span>"
+    ]
+  },
+  {
+    "objectID": "seleccionadas/idea-1.html#juicio-de-evaluación",
+    "href": "seleccionadas/idea-1.html#juicio-de-evaluación",
+    "title": "12  A1 · Expansión urbana",
+    "section": "12.7 7. Juicio de evaluación",
+    "text": "12.7 7. Juicio de evaluación\nLa matriz vigente prioriza A1 para prefactibilidad por el interés en imágenes de períodos regulares y una decisión municipal verificable. Primero deben documentarse usuario, periodicidad, área, referencia independiente y ventaja concreta de trabajar con el CEN. Si esa ventaja no aparece, la idea puede seguir siendo valiosa para el CIT, pero aún no sustenta un proyecto conjunto.",
+    "crumbs": [
+      "Ideas Seleccionadas",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>A1 · Expansión urbana</span>"
+    ]
+  },
+  {
+    "objectID": "seleccionadas/idea-1.html#referencias",
+    "href": "seleccionadas/idea-1.html#referencias",
+    "title": "12  A1 · Expansión urbana",
+    "section": "12.8 8. Referencias",
+    "text": "12.8 8. Referencias\n\nESA, World Settlement Footprint Tracker: antecedente de seguimiento periódico de asentamientos.\nUSGS, comparación de sensores para superficies impermeables: límites de escala en entornos urbanos heterogéneos.\nCopernicus, Sentinel-2: productos y características de la serie propuesta.",
+    "crumbs": [
+      "Ideas Seleccionadas",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>A1 · Expansión urbana</span>"
+    ]
+  },
+  {
+    "objectID": "seleccionadas/idea-2.html",
+    "href": "seleccionadas/idea-2.html",
+    "title": "13  B3 · Arbolado urbano",
+    "section": "",
+    "text": "13.1 1. Resumen ejecutivo\nCobertura de copas por barrio para orientar infraestructura verde\nUna municipalidad puede conocer sus áreas verdes administradas sin disponer de una medición comparable de cobertura de copas por barrio. Se propone delimitar copas arbóreas en un sector urbano y resumir su superficie por unidades territoriales acordadas con el usuario. El producto ayudaría a identificar barrios para verificar déficit de sombra y discutir intervenciones de infraestructura verde. La idea se recomienda para prefactibilidad, condicionada a imágenes cercanas a 1 m, permisos de uso y una referencia independiente.",
+    "crumbs": [
+      "Ideas Seleccionadas",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>B3 · Arbolado urbano</span>"
+    ]
+  },
+  {
+    "objectID": "seleccionadas/idea-2.html#problema-objetivo-y-alcance",
+    "href": "seleccionadas/idea-2.html#problema-objetivo-y-alcance",
+    "title": "13  B3 · Arbolado urbano",
+    "section": "13.2 2. Problema, objetivo y alcance",
+    "text": "13.2 2. Problema, objetivo y alcance\nLa decisión específica es qué barrios y espacios públicos revisar primero para mantención o nuevas intervenciones de arbolado. La comuna, los barrios, la fecha de análisis y la institución usuaria aún no están definidos. La unidad principal de resultado será el porcentaje de superficie cubierta por copa en cada barrio, acompañado de su incertidumbre. Esta medida no equivale a un inventario de árboles individuales ni demuestra beneficios térmicos o sanitarios por sí sola.\nLa pregunta académica es si un método de segmentación con imágenes de alta resolución identifica mejor las copas urbanas —en especial bajo sombras, junto a edificios y en árboles pequeños— que una clasificación espectral sencilla. El estudio de Chen y colaboradores ofrece un antecedente de comparación con imágenes multitemporales de alta resolución; su desempeño no puede extrapolarse sin prueba local.",
+    "crumbs": [
+      "Ideas Seleccionadas",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>B3 · Arbolado urbano</span>"
+    ]
+  },
+  {
+    "objectID": "seleccionadas/idea-2.html#requerimientos-e-insumos",
+    "href": "seleccionadas/idea-2.html#requerimientos-e-insumos",
+    "title": "13  B3 · Arbolado urbano",
+    "section": "13.3 3. Requerimientos e insumos",
+    "text": "13.3 3. Requerimientos e insumos\nSe necesitan imágenes ópticas ortorrectificadas, idealmente submétricas o cercanas a 1 m, con fecha, resolución, metadatos y permiso explícito para procesar y publicar resultados derivados. Si hay dos estaciones comparables, podrán evaluarse beneficios de una segunda fecha; una sola fecha permite un piloto mínimo. También se requieren límites barriales estables y muestras de copas y no copas interpretadas en imágenes aún más finas o verificadas en terreno, incluidas zonas con sombra, césped, jardines, techos y otros objetos confundibles.\nLa existencia de métodos publicados está documentada; no está confirmada la disponibilidad de imágenes adecuadas para una comuna chilena, ni un municipio usuario, ni muestras independientes, ni el tiempo de cómputo y apoyo técnico del CEN. Una imagen Sentinel-2 de 10 m puede servir para contexto vegetal general, pero no reemplaza la resolución necesaria para delimitar copas urbanas finas.",
+    "crumbs": [
+      "Ideas Seleccionadas",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>B3 · Arbolado urbano</span>"
+    ]
+  },
+  {
+    "objectID": "seleccionadas/idea-2.html#método-y-validación",
+    "href": "seleccionadas/idea-2.html#método-y-validación",
+    "title": "13  B3 · Arbolado urbano",
+    "section": "13.4 4. Método y validación",
+    "text": "13.4 4. Método y validación\nSe acordará una definición operativa de «copa» y se seleccionarán barrios con distinta densidad, tejido urbano y tamaño de árboles. Tras controlar geometría y sombras, se entrenará un segmentador sobre áreas separadas espacialmente de los barrios de prueba. La línea base será una clasificación simple de vegetación sobre la misma imagen. Si existen dos fechas comparables, se medirá por separado el valor de agregar información multitemporal.\nLa evaluación usará puntos o polígonos de referencia independientes del entrenamiento. Se reportarán precisión, exhaustividad e intersección sobre unión de la clase copa, además de error e intervalo de confianza del porcentaje de cobertura por barrio. Se revisarán errores por sombra, árboles pequeños y tipo de tejido urbano. Un mapa visualmente convincente no sustituye esa validación; para estimar áreas e incertidumbre se seguirán las buenas prácticas de Olofsson y colaboradores adaptadas al muestreo del piloto.",
+    "crumbs": [
+      "Ideas Seleccionadas",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>B3 · Arbolado urbano</span>"
+    ]
+  },
+  {
+    "objectID": "seleccionadas/idea-2.html#resultados-esperados",
+    "href": "seleccionadas/idea-2.html#resultados-esperados",
+    "title": "13  B3 · Arbolado urbano",
+    "section": "13.5 5. Resultados esperados",
+    "text": "13.5 5. Resultados esperados\nEntregable: mapa de copas fechado, tabla de cobertura por barrio, áreas de incertidumbre y reporte de exactitud. Uso: orientar revisión municipal y priorizar sectores donde considerar arbolado o mantención, junto con criterios de espacio disponible y equidad que el usuario deberá aportar. Aporte académico: medir la ganancia del método de segmentación frente a la línea base y, si hay datos, el efecto de la segunda fecha en barrios con distintas condiciones urbanas.",
+    "crumbs": [
+      "Ideas Seleccionadas",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>B3 · Arbolado urbano</span>"
+    ]
+  },
+  {
+    "objectID": "seleccionadas/idea-2.html#viabilidad-y-colaboración",
+    "href": "seleccionadas/idea-2.html#viabilidad-y-colaboración",
+    "title": "13  B3 · Arbolado urbano",
+    "section": "13.6 6. Viabilidad y colaboración",
+    "text": "13.6 6. Viabilidad y colaboración\nEl CIT definiría las unidades de análisis, la pregunta territorial, el muestreo, la validación y el vínculo municipal. El CEN podría contribuir con imágenes de resolución adecuada, procesamiento de mosaicos y especialistas en segmentación, sujeto a disponibilidad y autorización. Si no se verifica un aporte específico del CEN, el alcance debe replantearse antes de presentarlo como colaboración institucional.\nEl riesgo principal es no disponer de imágenes finas con permisos suficientes. También pueden dificultar la prueba la sombra, la falta de muestras externas y diferencias estacionales. No hay presupuesto, dedicaciones ni calendario acordados, por lo que el plazo exploratorio del banco no es un compromiso.",
+    "crumbs": [
+      "Ideas Seleccionadas",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>B3 · Arbolado urbano</span>"
+    ]
+  },
+  {
+    "objectID": "seleccionadas/idea-2.html#juicio-de-evaluación",
+    "href": "seleccionadas/idea-2.html#juicio-de-evaluación",
+    "title": "13  B3 · Arbolado urbano",
+    "section": "13.7 7. Juicio de evaluación",
+    "text": "13.7 7. Juicio de evaluación\nLa matriz vigente mantiene B3 en la terna porque concentra interés de ambas direcciones, figura en el voto por las tres temáticas y permite una decisión municipal delimitada. Esa preferencia no resuelve la disponibilidad de imágenes finas, los permisos ni la validación independiente; deben comprobarse antes de proponer un piloto.\nRecomendación: avanzar a prefactibilidad condicionada. Antes de piloto deben identificarse municipio, área, imágenes y licencias, muestra independiente, umbrales de calidad y tarea concreta del CEN. Si falta la resolución necesaria, comparar B2 caminos rurales como alternativa de cartera; B2 también exige revisar la calidad de sus imágenes y la continuidad de la red vial.",
+    "crumbs": [
+      "Ideas Seleccionadas",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>B3 · Arbolado urbano</span>"
+    ]
+  },
+  {
+    "objectID": "seleccionadas/idea-2.html#referencias",
+    "href": "seleccionadas/idea-2.html#referencias",
+    "title": "13  B3 · Arbolado urbano",
+    "section": "13.8 8. Referencias",
+    "text": "13.8 8. Referencias\n\nChen et al. (2023), Remote Sensing: segmentación de copa urbana con imágenes multitemporales de alta resolución.\nOlofsson et al. (2014), Remote Sensing of Environment: evaluación de exactitud e incertidumbre de superficies cartografiadas.\nCopernicus Emergency Management Service, clases de resolución de imágenes: distinción entre imágenes muy finas y productos regionales; no implica disponibilidad para este piloto.",
+    "crumbs": [
+      "Ideas Seleccionadas",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>B3 · Arbolado urbano</span>"
+    ]
+  },
+  {
+    "objectID": "seleccionadas/idea-3.html",
+    "href": "seleccionadas/idea-3.html",
+    "title": "14  C1 · Incendios Forestales",
+    "section": "",
+    "text": "14.1 1. Resumen ejecutivo\nImágenes oportunas, combustible e infraestructura expuesta\nPara apoyar una emergencia forestal, una imagen aislada no basta: importa cuándo fue adquirida, qué vegetación o combustible potencial hay en el territorio y qué viviendas, caminos o servicios podrían verse expuestos. Se propone un piloto que una actualización satelital, caracterización de combustible y capas de infraestructura, con evaluación posterior de severidad. El alcance debe formularse con una institución usuaria y como complemento de las capacidades de emergencia del CEN. La idea entra en la terna de trabajo por el voto expresado en la revisión de prioridades, con factibilidad operativa aún no demostrada.",
+    "crumbs": [
+      "Ideas Seleccionadas",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>C1 · Incendios Forestales</span>"
+    ]
+  },
+  {
+    "objectID": "seleccionadas/idea-3.html#problema-objetivo-y-alcance",
+    "href": "seleccionadas/idea-3.html#problema-objetivo-y-alcance",
+    "title": "14  C1 · Incendios Forestales",
+    "section": "14.2 2. Problema, objetivo y alcance",
+    "text": "14.2 2. Problema, objetivo y alcance\nLa decisión a apoyar sería qué sectores verificar primero durante y después de un incendio, según observaciones recientes y exposición territorial. Se distinguen tres tiempos que requieren datos y productos diferentes: preparación previa de capas de vegetación e infraestructura; situación durante el evento con observaciones disponibles y su hora de adquisición; y evaluación posincendio de área afectada y cambio de vegetación. Un foco activo, la severidad de vegetación y el daño a un activo son conceptos distintos y no deben aparecer como una sola medida de riesgo.\nLa «materialidad» se tratará en dos componentes: vegetación y combustible potencial, con clase y condición observables, e infraestructura y activos expuestos, como viviendas, caminos, establecimientos y redes críticas. Su cruce identifica zonas de interés para verificación; no demuestra ignición, propagación ni daños. El territorio, usuario, evento histórico para la prueba y escala todavía deben definirse.",
+    "crumbs": [
+      "Ideas Seleccionadas",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>C1 · Incendios Forestales</span>"
+    ]
+  },
+  {
+    "objectID": "seleccionadas/idea-3.html#requerimientos-e-insumos",
+    "href": "seleccionadas/idea-3.html#requerimientos-e-insumos",
+    "title": "14  C1 · Incendios Forestales",
+    "section": "14.3 3. Requerimientos e insumos",
+    "text": "14.3 3. Requerimientos e insumos\nPara la fase previa se necesitan mapas recientes de cobertura y combustible, límites de interfaz urbano-rural, meteorología y capas fechadas de infraestructura. Durante el evento pueden usarse detecciones térmicas de NASA FIRMS y las imágenes ópticas o radar que estén efectivamente disponibles. FIRMS distribuye focos activos globales normalmente dentro de unas tres horas de la observación, pero su resolución y frecuencia no permiten representar por sí solos el perímetro exacto ni prometer vigilancia continua. Para la fase posterior se requieren imágenes ópticas anteriores y posteriores, junto con perímetros oficiales o muestras de terreno para contraste; el índice dNBR es un indicador de cambio de vegetación, no una constatación directa de daño estructural.\nEl CEN podría aportar una cadena de adquisición, procesamiento y publicación con metadatos de hora, resolución, nubosidad y zonas no observables. El CIT integraría las capas de materialidad y exposición, acordaría prioridades con la institución usuaria y evaluaría los productos. Faltan acuerdos de acceso, una latencia medible, imágenes útiles para un evento concreto y referencias independientes.",
+    "crumbs": [
+      "Ideas Seleccionadas",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>C1 · Incendios Forestales</span>"
+    ]
+  },
+  {
+    "objectID": "seleccionadas/idea-3.html#método-y-validación",
+    "href": "seleccionadas/idea-3.html#método-y-validación",
+    "title": "14  C1 · Incendios Forestales",
+    "section": "14.4 4. Método y validación",
+    "text": "14.4 4. Método y validación\nEl piloto se iniciará con un incendio histórico, elegido por disponibilidad de imágenes y datos de contraste. Se preparará una capa previa de combustible potencial y activos expuestos. Para cada observación durante el evento se registrarán hora de adquisición, hora de disponibilidad, cobertura y calidad. Las detecciones se contrastarán con reportes oficiales y se señalarán incertidumbres, en especial bajo humo, nubes o entre pasos satelitales. Luego se calculará cambio espectral pre/post y se comparará con un perímetro y muestras independientes de severidad.\nSe reportarán oportunidad de entrega, cobertura temporal y espacial, errores de detección, exactitud del área quemada y concordancia de clases de severidad. Para la utilidad territorial se revisará si el cruce con combustible e infraestructura ordena mejor los sectores de inspección que usar solamente focos o un mapa de área quemada. Ningún resultado se publicará como daño confirmado sin verificación humana. Una fase prospectiva de emergencia solo sería admisible tras medir la latencia y acordar un protocolo institucional.",
+    "crumbs": [
+      "Ideas Seleccionadas",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>C1 · Incendios Forestales</span>"
+    ]
+  },
+  {
+    "objectID": "seleccionadas/idea-3.html#contexto-de-la-temporada-20262027",
+    "href": "seleccionadas/idea-3.html#contexto-de-la-temporada-20262027",
+    "title": "14  C1 · Incendios Forestales",
+    "section": "14.5 5. Contexto de la temporada 2026–2027",
+    "text": "14.5 5. Contexto de la temporada 2026–2027\nEl diagnóstico del 10 de diciembre de 2026 de NOAA sitúa el período bajo condiciones de El Niño y considera probable su continuidad hasta enero–marzo de 2027. La Dirección Meteorológica de Chile advierte que eso no implica automáticamente más incendios ni máximas altas en todo Chile: el combustible acumulado y las condiciones locales de calor, humedad y viento determinan los días críticos. Por ello, El Niño justifica preparar y probar el flujo de información, mientras que cualquier activación deberá apoyarse en pronósticos y alertas territoriales actualizados. La CONAF publica indicadores específicos de ignición y propagación para ese fin.",
+    "crumbs": [
+      "Ideas Seleccionadas",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>C1 · Incendios Forestales</span>"
+    ]
+  },
+  {
+    "objectID": "seleccionadas/idea-3.html#resultados-esperados-y-colaboración",
+    "href": "seleccionadas/idea-3.html#resultados-esperados-y-colaboración",
+    "title": "14  C1 · Incendios Forestales",
+    "section": "14.6 6. Resultados esperados y colaboración",
+    "text": "14.6 6. Resultados esperados y colaboración\nEntregable: protocolo reproducible, tablero o capas fechadas de observación, mapa de combustible potencial, inventario de activos expuestos y evaluación posincendio con incertidumbre. Uso: orientar inspección y coordinación, sujeto a la decisión de la autoridad competente. Aporte académico: medir el costo de la latencia y de la cobertura incompleta sobre la utilidad del producto, y comparar una priorización por focos con otra que añada combustible y exposición.\nEl CIT asumiría la pregunta territorial, calidad de capas de infraestructura y validación con usuario. El CEN podría proporcionar la operación de imágenes y procesamiento oportuno, siempre que confirme capacidad, permisos y complementariedad con su trabajo de emergencias. No hay financiamiento, dedicación ni tiempos de entrega comprometidos.",
+    "crumbs": [
+      "Ideas Seleccionadas",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>C1 · Incendios Forestales</span>"
+    ]
+  },
+  {
+    "objectID": "seleccionadas/idea-3.html#juicio-de-evaluación",
+    "href": "seleccionadas/idea-3.html#juicio-de-evaluación",
+    "title": "14  C1 · Incendios Forestales",
+    "section": "14.7 7. Juicio de evaluación",
+    "text": "14.7 7. Juicio de evaluación\nLa matriz vigente prioriza C1 para prefactibilidad por la necesidad de actualización para emergencias y por integrar combustible potencial e infraestructura expuesta. Esa formulación aún no prueba el valor añadido del CEN. Se deben acordar usuario, caso retrospectivo, fuentes, tiempos de actualización, validación y encaje con su portafolio. Si no existe capacidad de adquisición y entrega apropiada, el alcance debe quedar como estudio retrospectivo sin promesa operativa.",
+    "crumbs": [
+      "Ideas Seleccionadas",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>C1 · Incendios Forestales</span>"
+    ]
+  },
+  {
+    "objectID": "seleccionadas/idea-3.html#referencias",
+    "href": "seleccionadas/idea-3.html#referencias",
+    "title": "14  C1 · Incendios Forestales",
+    "section": "14.8 8. Referencias",
+    "text": "14.8 8. Referencias\n\nNOAA/CPC, diagnóstico ENSO del 10 de diciembre de 2026 y DMC, boletín estacional 2026–2027: contexto climático y sus límites.\nCONAF, situación y pronóstico de incendios: variables meteorológicas y de combustible para decisiones locales.\nNASA FIRMS: detecciones térmicas cercanas al tiempo de observación.\nUSGS, glosario de severidad posincendio: significado del índice dNBR.",
+    "crumbs": [
+      "Ideas Seleccionadas",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>C1 · Incendios Forestales</span>"
+    ]
+  },
+  {
+    "objectID": "reuniones.html",
+    "href": "reuniones.html",
+    "title": "15  Reuniones",
+    "section": "",
+    "text": "15.1 14 de octubre de 2026 · Visita institucional\nEl CIT visitó el CEN en Cerrillos, por invitación del centro, de 14:30 a 16:30. Participaron Denis Berroeta y otros integrantes del CIT; entre los anfitriones estuvieron Miguel Barría, Gabriel Olivares y Sebastián Orellana. Miguel presentó cuatro sistemas estratégicos, una hoja de ruta satelital y la línea SDA. Después se recorrieron ensamblaje, control de misión, ciencia de datos e innovación. Las ideas compartidas durante la primera conversación no quedaron detalladas como acuerdos.",
+    "crumbs": [
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Reuniones</span>"
+    ]
+  },
+  {
+    "objectID": "reuniones.html#de-octubre-de-2026-seguimiento-del-banco-de-ideas",
+    "href": "reuniones.html#de-octubre-de-2026-seguimiento-del-banco-de-ideas",
+    "title": "15  Reuniones",
+    "section": "15.2 27 de octubre de 2026 · Seguimiento del Banco de Ideas",
+    "text": "15.2 27 de octubre de 2026 · Seguimiento del Banco de Ideas\nParticiparon Joselyn Robledo, Claudia Ibañez Grass, Marcela Letelier, John Treimun y Denis Berroeta. Joselyn explicó el ciclo de iniciativas: laboratorio de ideas —desafío, recepción, análisis, maduración, perfil, formulación y evaluación técnica y estratégica— seguido, si pasa a proyecto, por gestión del portafolio. Se mostraron ocho proyectos del CEN. El ciclo de vida desarrolla los pasos posteriores.\nEl siguiente paso conversado fue que el CIT prepararía tres ideas de posible interés para ambas instituciones y coordinaría su presentación al laboratorio. Según lo explicado en la reunión, en una eventual postulación el CEN actuaría como socio estratégico y la universidad sería postulante cuando corresponda. Los aportes concretos y el instrumento institucional deben definirse por propuesta; no se acordó financiamiento.\nEl avance posterior, la terna actual y las tareas abiertas se consolidan en Estado y próximos pasos. Esta página conserva el detalle de las dos reuniones registradas, sin atribuir a ellas las decisiones documentales tomadas después.",
+    "crumbs": [
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Reuniones</span>"
+    ]
+  },
+  {
+    "objectID": "references.html",
+    "href": "references.html",
+    "title": "Bibliografía",
+    "section": "",
+    "text": "Fuentes institucionales y lecturas de apoyo",
+    "crumbs": [
+      "Bibliografía"
+    ]
+  },
+  {
+    "objectID": "references.html#fuentes-institucionales-y-lecturas-de-apoyo",
+    "href": "references.html#fuentes-institucionales-y-lecturas-de-apoyo",
+    "title": "Bibliografía",
+    "section": "",
+    "text": "Fuerza Aérea de Chile: estructura orgánica y función del CEN. Fuente institucional para el capítulo Misión.\nFuerza Aérea de Chile: inauguración del Centro Espacial Nacional (23-12-2025).\nFuerza Aérea de Chile: rol del CEN presentado por su director (27-07-2026).\nFuerza Aérea de Chile: ensamblaje de SNSAT-1 y SNSAT-2 (25-08-2026).\n\n\nFuentes empleadas para especificar la terna y sus alternativas\n\nChen, S. y cols. (2023). Urban Tree Canopy Mapping Based on Double-Branch Convolutional Neural Network and Multi-Temporal High Spatial Resolution Satellite Imagery. Remote Sensing, 15(3), 765.\nESA, World Settlement Footprint Tracker: referencia para el seguimiento periódico de expansión urbana.\nUSGS, sensores para superficies impermeables urbanas: efecto de la resolución en la cartografía urbana.\nNASA FIRMS y USGS, glosario de severidad posincendio: focos activos y evaluación posterior de vegetación, respectivamente.\nNOAA/CPC, diagnóstico ENSO del 10-12-2026; DMC, boletín estacional 2026–2027; CONAF, situación y pronóstico de incendios: contexto temporal y variables de peligro local.\nSilva, M. y cols. (2023). Automated Detection and Analysis of Massive Mining Waste Deposits Using Sentinel-2 Satellite Imagery and Artificial Intelligence. Remote Sensing, 15(20), 4949. Estudia botaderos de estériles y lixiviación, no un catastro de relaves.\nEudaric, J. y cols. (2024). A satellite imagery-driven framework for rapid resource allocation in flood scenarios to enhance loss and damage fund effectiveness. Scientific Reports, 14, 19290.\nOlofsson, P. y cols. (2014). Good practices for estimating area and assessing accuracy of land change. Remote Sensing of Environment, 148, 42–57.\nDatos y antecedentes institucionales para el banco y las alternativas: CONAF, catastro regional; SERNAGEOMIN, catastro de relaves; DGA, estaciones; IDE Chile, Geoportal.\nDocumentación de imágenes: USGS, Landsat Surface Reflectance; Copernicus, Sentinel-1 y Sentinel-2.\nCopernicus Emergency Management Service, uso y limitaciones de imágenes de observación terrestre.",
+    "crumbs": [
+      "Bibliografía"
+    ]
+  },
+  {
+    "objectID": "references.html#antecedentes-científicos-para-las-ideas",
+    "href": "references.html#antecedentes-científicos-para-las-ideas",
+    "title": "Bibliografía",
+    "section": "Antecedentes científicos para las ideas",
+    "text": "Antecedentes científicos para las ideas\nEstos trabajos ofrecen antecedentes metodológicos. No constituyen evidencia de factibilidad local ni justifican por sí solos la priorización de una idea.\n\n\n\nIdea\nCaso citado\n\n\n\n\nA1\nSuperficies impermeables con datos ópticos y SAR\n\n\nA2\nDinámica de bosque nativo y plantaciones en Chile\n\n\nA3\nInundación estacional en humedales\n\n\nA4\nCambios costeros con Landsat y Sentinel-2\n\n\nA5\nCambios glaciares en los Andes centrales\n\n\nB1\nExtracción de huellas de edificios\n\n\nB2\nExtracción de caminos\n\n\nB3\nMapeo de copas urbanas\n\n\nB4\nReferencia científica específica pendiente.\n\n\nB5\nDepósitos mineros con Sentinel-2 e IA\n\n\nC1\nSeveridad de incendios con Sentinel-2\n\n\nC2\nInundación y exposición de edificios y población\n\n\nC3\nDeslizamientos en los Andes patagónicos\n\n\nC4\nArbolado y calor urbano\n\n\nC5\nRequerimientos de riego en la cuenca del Maipo",
+    "crumbs": [
+      "Bibliografía"
+    ]
+  }
+]

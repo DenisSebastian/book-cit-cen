@@ -1,0 +1,86 @@
+# Riesgos y decisiones territoriales
+
+Estas propuestas combinan observación terrestre con exposición, vulnerabilidad o necesidades de gestión. Un mapa de imagen es un insumo para **verificación y decisión**, no una constatación automática de impacto.
+
+| ID | Idea y decisión que apoyaría | Aporte potencial CEN / CIT | Complejidad y plazo estimado |
+|---|---|---|---|
+| [C1](#c1) | **Incendios:** observaciones oportunas, combustible y activos expuestos para orientar verificación | Imágenes actualizables y pre/post / vegetación, infraestructura y validación | Media; 3–4 meses para piloto retrospectivo |
+| [C2](#c2) | **Inundación:** extensión observada y exposición para priorizar visitas | SAR pre/durante o imágenes ópticas / infraestructura y validación | Alta; 4–6 meses |
+| [C3](#c3) | **Deslizamientos:** detectar cicatrices y posibles cortes viales | Imágenes pre/post y alta resolución / terreno, red vial y expertos | Alta; 4–6 meses |
+| [C4](#c4) | **Calor urbano:** priorizar barrios para sombra y arbolado | Imagen de cobertura y fuente térmica externa / vulnerabilidad y municipio | Media-alta; 4–5 meses |
+| [C5](#c5) | **Riego:** anomalías de vigor y demanda hídrica para orientar visitas | Series multiespectrales / cultivos, meteorología y contraste | Alta; 4–6 meses |
+
+## Fichas individuales
+
+Las imágenes son referenciales y no muestran resultados de pilotos. Los aportes institucionales y plazos son posibilidades de trabajo, sujetas a datos, permisos y acuerdos.
+
+## C1. Severidad de incendios y activos potencialmente afectados {#c1}
+
+<p class="idea-subtitle">Observaciones oportunas, combustible y activos para priorizar verificación</p>
+
+![Imagen referencial de severidad de incendios y activos potencialmente afectados.](../images/c1-severidad-de-incendios.jpeg){.idea-detail-image #fig-c1}
+
+La propuesta busca integrar observaciones disponibles durante un incendio con información previa de **vegetación o combustible potencial** y de **infraestructura expuesta**. Después del evento, produciría un mapa de cambio y severidad de vegetación para priorizar verificación y recuperación. Focos activos, severidad y daño material son productos distintos. Se formularía como **complemento** del trabajo de emergencias del CEN.
+
+El CEN podría aportar imágenes ópticas previas y posteriores, las observaciones actualizables disponibles durante la emergencia y un flujo que registre su latencia real. El CIT reuniría capas de combustible e infraestructura, interpretaría la severidad ecológica, obtendría muestras de campo y acordaría criterios de prioridad con el usuario. La [ficha de prefactibilidad](../seleccionadas/idea-3.qmd) detalla cómo probarlo con un incendio histórico antes de prometer uso operativo.
+
+La complejidad estimada es media. El diseño y la validación del piloto tomarían **3–4 meses**; la latencia operativa se estudiaría aparte. El plazo se cuenta una vez disponibles datos, permisos, contraparte y personal.
+
+Como antecedente metodológico, véase [modelación de severidad del incendio 2016–17 con Sentinel-2](https://www.tandfonline.com/doi/full/10.1080/01431161.2023.2205981).
+
+## C2. Inundación observada y exposición de infraestructura {#c2}
+
+<p class="idea-subtitle">Extensión observada y exposición para orientar visitas</p>
+
+![Imagen referencial de agua sobre terreno agrícola; no documenta una inundación específica.](../images/c2-inundacion-e-infraestructura.jpeg){.idea-detail-image #fig-c2}
+
+La propuesta busca combinar extensión observada de una crecida con caminos, edificaciones y servicios para ordenar visitas de verificación. También podría complementar, sin duplicar, la línea de emergencias del CEN.
+
+El CEN podría aportar pares SAR anteriores y contemporáneos al evento, capacidad de procesamiento o imágenes ópticas cuando el cielo lo permita; habría que comprobar la latencia real de adquisición. El CIT integraría capas de infraestructura, analizaría exposición, diseñaría validación externa y acordaría un protocolo con el usuario de emergencias.
+
+La complejidad estimada es alta. El piloto metodológico tomaría **4–6 meses** y no implica una respuesta operativa en horas. El plazo se cuenta una vez disponibles datos, permisos, contraparte y personal.
+
+Como antecedente metodológico, véase [marco de asignación de recursos con Sentinel-1 y exposición de edificios/población](https://www.nature.com/articles/s41598-024-69977-1).
+
+## C3. Deslizamientos y cortes potenciales de conectividad {#c3}
+
+<p class="idea-subtitle">Cicatrices recientes y posibles cortes de conectividad</p>
+
+![Imagen referencial de deslizamientos y cortes potenciales de conectividad.](../images/c3-deslizamientos-y-conectividad.jpeg){.idea-detail-image #fig-c3}
+
+La propuesta busca detectar cicatrices recientes en laderas y cruzarlas con caminos y localidades para priorizar inspección. Es un **tamizaje**: la imagen no determina por sí sola estabilidad de taludes ni peligro futuro.
+
+El CEN podría facilitar imágenes anteriores y posteriores al evento, escenas de alta resolución para movimientos pequeños y cómputo para mosaicos. El CIT integraría un modelo de terreno y la red vial, curaría ejemplos, coordinaría validación experta y definiría umbrales de alerta.
+
+La complejidad estimada es alta y el piloto tomaría **4–6 meses**. El plazo se cuenta una vez disponibles datos, permisos, contraparte y personal.
+
+Como antecedente metodológico, véase [inventario automático de deslizamientos en los Andes patagónicos](https://www.mdpi.com/2072-4292/14/18/4622).
+
+## C4. Barrios prioritarios ante calor urbano {#c4}
+
+<p class="idea-subtitle">Barrios donde evaluar sombra y arbolado</p>
+
+![Imagen referencial de barrios prioritarios ante calor urbano.](../images/c4-calor-urbano.jpeg){.idea-detail-image #fig-c4}
+
+La propuesta busca combinar temperatura superficial, cobertura verde y vulnerabilidad social para proponer zonas donde evaluar sombra o arbolado. La temperatura de superficie **no equivale** directamente a temperatura del aire ni a riesgo sanitario individual.
+
+El CEN podría aportar imágenes ópticas para caracterizar cobertura. Para estimar temperatura superficial haría falta una fuente térmica externa, como Landsat, si el centro no dispone de un sensor adecuado. El CIT integraría indicadores sociodemográficos, criterios de equidad y diálogo municipal para evaluar lugares factibles.
+
+La complejidad estimada es media-alta y el piloto tomaría **4–5 meses**. El plazo se cuenta una vez disponibles datos, permisos, contraparte y personal.
+
+Como antecedente metodológico, véase [asignación de arbolado con datos de copa y calor urbano](https://www.sciencedirect.com/science/article/pii/S1618866723002868).
+
+## C5. Estrés hídrico de áreas agrícolas y gestión de riego {#c5}
+
+<p class="idea-subtitle">Anomalías agrícolas para orientar gestión del riego</p>
+
+![Imagen referencial de estrés hídrico de áreas agrícolas y gestión de riego.](../images/c5-estres-hidrico-y-riego.jpeg){.idea-detail-image #fig-c5}
+
+La propuesta busca detectar anomalías de vigor y demanda hídrica en una zona agrícola para orientar visitas y conversación con regantes. No se deducirían extracciones efectivas ni derechos de agua solo desde el satélite; la estimación de evapotranspiración requeriría meteorología y validación.
+
+El CEN podría aportar series multiespectrales de temporada, cómputo y productos complementarios. El CIT delimitaría una cuenca y cultivos con usuarios, integraría información climática e hídrica, obtendría mediciones de contraste y traduciría los resultados en indicadores de gestión.
+
+La complejidad estimada es alta y el piloto tomaría **4–6 meses**. El plazo se cuenta una vez disponibles datos, permisos, contraparte y personal.
+
+Como antecedente metodológico, véase [coeficientes de cultivo y requerimientos de riego en la cuenca del Maipo](https://www.sciencedirect.com/science/article/pii/S2772737822000335).
+

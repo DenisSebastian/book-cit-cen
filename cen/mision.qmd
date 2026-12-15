@@ -1,0 +1,25 @@
+# Misión
+
+La [estructura orgánica publicada por la Fuerza Aérea de Chile](https://fach.mil.cl/gob_transp/organica/emgcen.html) describe al CEN como un órgano de la Dirección Espacial cuya **función** es materializar iniciativas de investigación, innovación, desarrollo y emprendimiento impulsadas por el Estado y la institución en los ámbitos espacial, geoespacial, de grandes datos y afines. La fuente denomina este mandato «función», no lo presenta como una declaración formal titulada «misión».
+
+![Edificio del Centro Espacial Nacional en Cerrillos.](../images/Centro_Espacial_Nacional.jpg){.cen-photo #fig-cen-edificio}
+
+En la [presentación institucional de su inauguración](https://fach.mil.cl/presidente-de-la-republica-inaugura-el-centro-espacial-nacional-hito), la FACh explica que el centro reúne investigación científica, desarrollo tecnológico y operación satelital para fortalecer las capacidades espaciales nacionales y apoyar decisiones del Estado con información geoespacial. Su director también ha señalado como objetivo la autonomía del país y la soberanía sobre sus datos e información. [Fuente: FACh, julio de 2026](https://fach.mil.cl/fuerza-aerea-dio-a-conocer-el-rol-del-centro-espacial-nacional-en-feria).
+
+Para la colaboración con el CIT, esa función abre un espacio de trabajo en el uso de observación terrestre para producir evidencia territorial. La definición de un proyecto concreto, el acceso a datos y los aportes de cada institución aún requieren acuerdos propios.
+
+## Orientación presentada al CIT
+
+| Línea | Alcance consignado en la visita | Relevancia para CIT |
+|---|---|---|
+| Sistema Nacional Satelital | Desarrollo, adquisición, operación y productos satelitales | Observación terrestre y aplicaciones territoriales |
+| Sistema Nacional de Comunicaciones | Coordinación nacional y con Fuerzas Armadas | Alcance civil por precisar |
+| Sistema Nacional Regional | Centros previstos en Antofagasta y Magallanes | Demandas territoriales por explorar |
+| Sistema Nacional Satelital en Educación | Componente educativo | Formación e investigación aplicada por definir |
+| SDA | Observación del dominio espacial | Relación con operaciones por documentar |
+
+La denominación exacta, responsables y estado de estas líneas se deben confirmar con el CEN. Las fechas mencionadas para Echo 1 y Echo 2 no identifican con certeza la etapa de cada misión y no se usan aquí como compromisos.
+
+## Preguntas para la colaboración
+
+¿Qué problemas públicos prioriza el CEN? ¿Qué productos y datos pueden usarse en investigación y pilotos? ¿Qué restricciones existen para publicación, cómputo y difusión? Esas respuestas son necesarias antes de definir el alcance de un proyecto conjunto.

@@ -1,0 +1,86 @@
+# Cambios del territorio
+
+Esta línea compara escenas o series temporales para ubicar cambios relevantes para planificación y gestión ambiental. Las cinco ideas son propuestas preliminares del CIT.
+
+| ID | Idea y decisión que apoyaría | Aporte potencial CEN / CIT | Complejidad y plazo estimado |
+|---|---|---|---|
+| [A1](#a1) | **Expansión urbana y sellado del suelo:** revisar crecimiento, drenaje y servicios | Imágenes de períodos regulares y comparables / indicador con municipio y validación | Media; 3–4 meses |
+| [A2](#a2) | **Bosque nativo:** distinguir pérdida, recuperación y fragmentación para conservación | Archivo multianual y cómputo / clases ecológicas, cartografía y terreno | Alta; 4–6 meses |
+| [A3](#a3) | **Humedales y agua:** diferenciar cambios estacionales y anomalías para gestión hídrica | Escenas ópticas y eventualmente SAR / delimitación y contraste con terreno | Media; 3–4 meses |
+| [A4](#a4) | **Línea de costa:** identificar retroceso, avance o intervenciones para revisión costera | Archivo óptico y eventual alta resolución / control de marea y usuario público | Alta; 4–6 meses |
+| [A5](#a5) | **Nieve y glaciares:** observar superficie y persistencia para planificación de cuenca | Series de alta montaña y cómputo / elección de cuenca y contraste con inventarios | Media-alta; 3–5 meses |
+
+## Fichas individuales
+
+Las imágenes son referenciales y no muestran resultados de pilotos. Los aportes institucionales y plazos son posibilidades de trabajo, sujetas a datos, permisos y acuerdos.
+
+## A1. Expansión urbana y sellado del suelo {#a1}
+
+<p class="idea-subtitle">Dónde crece la ciudad y qué suelo permeable se pierde</p>
+
+![Imagen referencial de expansión urbana y sellado del suelo.](../images/a1-expansion-urbana.jpeg){.idea-detail-image #fig-a1}
+
+La propuesta busca detectar dónde el crecimiento urbano reemplaza suelo permeable en el borde de una ciudad y entregar polígonos de cambio para revisar planes reguladores, drenaje y servicios.
+
+El CEN podría proporcionar y procesar una serie multiespectral de **períodos regulares y comparables**, con fechas y metadatos que permitan distinguir cambio persistente de estacionalidad. El CIT definiría el indicador junto con un municipio o gobierno regional, lo contrastaría con instrumentos de planificación y revisaría los falsos cambios. El aporte adicional del CEN frente a las fuentes abiertas aún debe demostrarse; la [ficha de prefactibilidad](../seleccionadas/idea-1.qmd) propone una prueba concreta.
+
+La complejidad estimada es media y el piloto tomaría **3–4 meses**. El plazo se cuenta una vez disponibles datos, permisos, contraparte y personal.
+
+Como antecedente metodológico, véase [mapeo multitemporal de superficies impermeables con imágenes ópticas y SAR](https://www.sciencedirect.com/science/article/pii/S1569843223004326).
+
+## A2. Pérdida, recuperación y fragmentación de bosque nativo {#a2}
+
+<p class="idea-subtitle">Cambios persistentes para orientar conservación y restauración</p>
+
+![Imagen referencial de pérdida, recuperación y fragmentación de bosque nativo.](../images/a2-bosque-nativo.jpeg){.idea-detail-image #fig-a2}
+
+La propuesta busca distinguir transiciones persistentes de bosque nativo, plantaciones y otros usos, con un reporte de fragmentación para orientar conservación o restauración.
+
+El CEN podría facilitar un archivo óptico multianual y cómputo para analizar las series; en zonas nubladas sería útil evaluar datos SAR. El CIT definiría las clases ecológicas, reuniría cartografía histórica, diseñaría el muestreo de validación y se vincularía con una contraparte ambiental.
+
+La complejidad estimada es alta y el piloto tomaría **4–6 meses**; separar estacionalidad de cambio real es esencial. El plazo se cuenta una vez disponibles datos, permisos, contraparte y personal.
+
+Como antecedente metodológico, véase [dinámica de bosque nativo y plantaciones en el sur de Chile](https://www.mdpi.com/2073-445X/15/1/188).
+
+## A3. Dinámica de humedales y cuerpos de agua {#a3}
+
+<p class="idea-subtitle">Variación estacional y anomalías para la gestión hídrica</p>
+
+![Imagen referencial de dinámica de humedales y cuerpos de agua.](../images/a3-humedales-y-agua.jpeg){.idea-detail-image #fig-a3}
+
+La propuesta busca medir contracción, expansión e inundación estacional de un humedal o conjunto de lagunas para apoyar gestión hídrica y conservación.
+
+El CEN podría facilitar imágenes ópticas de estaciones secas y húmedas, capacidad para procesar series y, si la nubosidad lo requiere, datos SAR. El CIT delimitaría el sistema con especialistas, contrastaría resultados con caudales o registros de terreno y definiría criterios para alertar cambios anómalos.
+
+La complejidad estimada es media y el piloto tomaría **3–4 meses**. El plazo se cuenta una vez disponibles datos, permisos, contraparte y personal.
+
+Como antecedente metodológico, véase [clasificación multitemporal de inundación estacional en humedales](https://www.sciencedirect.com/science/article/pii/S0303243422000927).
+
+## A4. Evolución de la línea de costa y ocupación del borde costero {#a4}
+
+<p class="idea-subtitle">Cambios costeros que ameritan revisión territorial</p>
+
+![Imagen referencial de evolución de la línea de costa y ocupación del borde costero.](../images/a4-linea-de-costa.jpeg){.idea-detail-image #fig-a4}
+
+La propuesta busca identificar tramos con retroceso, avance o grandes intervenciones recientes y generar un insumo de revisión para gestión costera; **no** sustituye una delimitación jurídica. Conecta con los usos potenciales de SHOA y concesiones marítimas mencionados en la reunión.
+
+El CEN podría aportar un archivo óptico georreferenciado con fechas de adquisición y, para tramos críticos, imágenes de mayor resolución. El CIT seleccionaría los tramos, controlaría el efecto de marea y estación, compararía con cartografía existente y trabajaría con un usuario público.
+
+La complejidad estimada es alta y el piloto tomaría **4–6 meses**. El plazo se cuenta una vez disponibles datos, permisos, contraparte y personal.
+
+Como antecedente metodológico, véase [evaluación de cambios costeros con Landsat y Sentinel-2](https://repository.library.noaa.gov/view/noaa/70962).
+
+## A5. Persistencia de nieve y retroceso glaciar en una cuenca {#a5}
+
+<p class="idea-subtitle">Superficie y persistencia observables en una cuenca andina</p>
+
+![Imagen referencial de persistencia de nieve y retroceso glaciar en una cuenca.](../images/a5-nieve-y-glaciares.jpeg){.idea-detail-image #fig-a5}
+
+La propuesta busca comparar temporadas de nieve y límites de hielo en una cuenca para apoyar planificación hídrica. El piloto reportaría **superficie y duración observables**, sin convertirlas automáticamente en volumen de agua.
+
+El CEN podría aportar series multiespectrales de alta montaña, escenas de fin de verano, cómputo y un modelo de elevación. El CIT elegiría la cuenca con un usuario, controlaría nubosidad y sombra, y contrastaría los resultados con inventarios y estaciones.
+
+La complejidad estimada es media-alta y el piloto tomaría **3–5 meses**. El plazo se cuenta una vez disponibles datos, permisos, contraparte y personal.
+
+Como antecedente metodológico, véase [cambios glaciares en los Andes centrales con Landsat y Sentinel-2](https://www.sciencedirect.com/science/article/pii/S0895981119301026).
+

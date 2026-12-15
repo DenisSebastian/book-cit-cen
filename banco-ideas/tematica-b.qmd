@@ -1,0 +1,86 @@
+# Inventarios y segmentación
+
+Estas ideas buscan identificar objetos o coberturas y contrastarlos con catastros existentes. La resolución requerida cambia según el objeto: varios casos necesitan imágenes de alta o muy alta resolución que no están confirmadas como disponibles.
+
+| ID | Idea y decisión que apoyaría | Aporte potencial CEN / CIT | Complejidad y plazo estimado |
+|---|---|---|---|
+| [B1](#b1) | **Edificaciones:** actualizar una capa de exposición | Imagen idealmente ≤1 m y cómputo / etiquetas y validación catastral | Alta; 4–6 meses |
+| [B2](#b2) | **Caminos rurales:** detectar tramos faltantes y evaluar conectividad | Imagen de alta resolución / red oficial, topología y validación local | Alta; 4–6 meses |
+| [B3](#b3) | **Arbolado urbano:** estimar cobertura por barrio | Imagen submétrica o cercana a 1 m / muestras y vínculo municipal | Media-alta; 3–5 meses |
+| [B4](#b4) | **Agricultura de precisión:** delimitar zonas de manejo para orientar muestreo, fertilización y riego | Series multiespectrales y cómputo / predios piloto, datos agronómicos y campo | Media-alta; 3–5 meses |
+| [B5](#b5) | **Depósitos mineros:** ubicar grandes depósitos y cambios superficiales | Mosaicos y eventual alta resolución / inventarios y validación ambiental | Media-alta; 3–5 meses |
+
+## Fichas individuales
+
+Las imágenes son referenciales y no muestran resultados de pilotos. Los aportes institucionales y plazos son posibilidades sujetas a datos, permisos y acuerdos. B4 corresponde a la versión vigente de agricultura de precisión.
+
+## B1. Huellas de edificaciones en zonas con catastro incompleto {#b1}
+
+<p class="idea-subtitle">Huellas edificadas para actualizar información de exposición</p>
+
+![Imagen referencial de huellas de edificaciones en zonas con catastro incompleto.](../images/b1-huellas-de-edificaciones.jpeg){.idea-detail-image #fig-b1}
+
+La propuesta busca delimitar edificaciones en un sector urbano o rural para actualizar una capa de exposición y apoyar la planificación de servicios. Las detecciones se revisarían manualmente antes de usarlas como catastro.
+
+El CEN podría facilitar imágenes ópticas de muy alta resolución, idealmente de 1 m o menos, y cómputo para entrenamiento e inferencia. El CIT seleccionaría el sector, prepararía etiquetas y validación local, y contrastaría los resultados con el catastro público y las necesidades municipales. Sentinel-2 sólo permitiría aproximar la extensión de asentamientos.
+
+La complejidad estimada es alta y el piloto tomaría **4–6 meses**. El plazo se cuenta una vez disponibles datos, permisos, contraparte y personal.
+
+Como antecedente metodológico, véase [extracción de huellas de edificios desde imágenes de muy alta resolución](https://www.tandfonline.com/doi/abs/10.1080/14498596.2022.2037473).
+
+## B2. Caminos secundarios y conectividad rural {#b2}
+
+<p class="idea-subtitle">Conectividad rural y tramos viales que faltan en el catastro</p>
+
+![Imagen referencial de caminos secundarios y conectividad rural.](../images/b2-caminos-rurales.jpeg){.idea-detail-image #fig-b2}
+
+La propuesta busca identificar tramos viales ausentes o desactualizados y verificar continuidad hacia localidades, servicios y rutas de evacuación.
+
+El CEN podría facilitar imágenes de alta o muy alta resolución, con fechas y ángulos adecuados, además de cómputo para segmentación. El CIT priorizaría territorios, integraría la red vial oficial, verificaría la continuidad topológica y validaría los tramos con actores locales.
+
+La complejidad estimada es alta y el piloto tomaría **4–6 meses**; vegetación, sombras y puentes pueden generar interrupciones falsas. El plazo se cuenta una vez disponibles datos, permisos, contraparte y personal.
+
+Como antecedente metodológico, véase [extracción de caminos con guía multiespectral](https://www.sciencedirect.com/science/article/pii/S092427162300206X).
+
+## B3. Cobertura arbórea urbana {#b3}
+
+<p class="idea-subtitle">Cobertura de copas para orientar infraestructura verde</p>
+
+![Imagen referencial de cobertura arbórea urbana.](../images/b3-arbolado-urbano.jpeg){.idea-detail-image #fig-b3}
+
+La propuesta busca delimitar copas y estimar cobertura arbórea por barrio para orientar mantención y nuevas áreas verdes. El entregable sería cobertura, no un conteo fiable de árboles individuales si la imagen es demasiado gruesa.
+
+El CEN podría aportar imágenes ópticas submétricas o cercanas a 1 m y capacidad para procesar mosaicos. El CIT definiría las unidades barriales, levantaría muestras de campo, controlaría el efecto de las sombras y vincularía el producto con planes municipales.
+
+La complejidad estimada es media-alta y el piloto tomaría **3–5 meses**. El plazo se cuenta una vez disponibles datos, permisos, contraparte y personal.
+
+Como antecedente metodológico, véase [mapeo de copas urbanas con imágenes satelitales multitemporales de alta resolución](https://www.mdpi.com/2072-4292/15/3/765).
+
+## B4. Agricultura de precisión {#b4}
+
+<p class="idea-subtitle">Zonas de manejo para decisiones de fertilización y riego por sector</p>
+
+![Imagen referencial de cultivos para la idea de agricultura de precisión.](../images/b4-agricultura-de-precision.jpeg){.idea-detail-image #fig-b4}
+
+La propuesta busca delimitar zonas de manejo dentro de predios según el vigor y la variabilidad del cultivo. El resultado orientaría el muestreo en terreno y decisiones de fertilización o riego por sector.
+
+El CEN podría aportar series multiespectrales, capacidad de cómputo e imágenes de mayor resolución cuando el tamaño del predio lo exija. El CIT identificaría predios piloto, integraría datos agronómicos, validaría los resultados en campo y dialogaría con productores.
+
+La complejidad estimada es media-alta y el piloto tomaría **3–5 meses**. El plazo se cuenta una vez disponibles predio, datos, permisos, contraparte y personal.
+
+Esta propuesta aún no incluye un caso científico específico.
+
+## B5. Depósitos mineros y huellas de faenas {#b5}
+
+<p class="idea-subtitle">Grandes depósitos y cambios superficiales para focalizar inspección</p>
+
+![Imagen referencial de depósitos mineros y huellas de faenas.](../images/b5-depositos-mineros.jpeg){.idea-detail-image #fig-b5}
+
+La propuesta busca identificar grandes depósitos de material minero y cambios de superficie para focalizar inspección y planificación ambiental, sin inferir estabilidad física o cumplimiento normativo desde la imagen.
+
+El CEN podría facilitar mosaicos multiespectrales del norte, series recientes, cómputo e imágenes de mayor resolución para confirmar bordes. El CIT definiría una taxonomía territorial, contrastaría inventarios públicos, diseñaría muestras independientes y buscaría una contraparte ambiental o regional.
+
+La complejidad estimada es media-alta y el piloto tomaría **3–5 meses**. El plazo se cuenta una vez disponibles datos, permisos, contraparte y personal.
+
+Como antecedente metodológico, véase [detección de depósitos mineros con Sentinel-2 e IA](https://www.mdpi.com/2072-4292/15/20/4949).
+

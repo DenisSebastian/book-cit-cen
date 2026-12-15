@@ -1,0 +1,26 @@
+# Departamentos
+
+Durante la visita se conocieron **cuatro áreas funcionales**. No consta que todas tengan rango formal de «departamento»; sus denominaciones deben confirmarse con el CEN.
+
+| Área visitada | Función registrada | Contraparte conocida | Punto por verificar |
+|---|---|---|---|
+| Laboratorio de ensamblaje satelital | Ensamblaje de satélites pequeños; también se describieron capacidades de diseño, integración y pruebas | Responsable por registrar | Nombre formal y capacidades operativas |
+| Operaciones y control de misión | Control de satélites y adquisición de imágenes | Responsable por registrar | Misiones, frecuencia, latencia y flujo de entrega |
+| Ciencia de Datos | Data Lake, cómputo HPC y una IDE/geoportal basada en ArcGIS | Sebastián Orellana | Catálogo, acceso, licencias y estado de apertura pública |
+| Innovación y Emprendimiento | Articulación de ideas y proyectos | Gabriel Olivares; Joselyn Robledo y Claudia Ibañez Grass vinculadas al Banco | Mandato, mecanismo de ingreso y roles exactos |
+
+## Laboratorio de ensamblaje satelital
+
+El recorrido incluyó el laboratorio donde se ensamblan satélites pequeños. También se describieron capacidades de diseño, integración y pruebas de tecnologías espaciales; el nombre formal y el estado operativo de cada una deben confirmarse con el CEN.
+
+![Trabajo en el laboratorio de ensamblaje satelital.](../images/lab-cen.jpeg){.cen-photo #fig-cen-laboratorio}
+
+## Operaciones y control de misión
+
+Esta área fue presentada como el espacio desde el que se controlan satélites y se adquieren imágenes. Para evaluar un piloto territorial todavía hace falta conocer las misiones operadas, la frecuencia de captura, la latencia y el flujo de entrega de los datos.
+
+![Personal trabajando frente a monitores en una sala de control de misión.](../images/mon-cen.jpeg){.cen-photo #fig-cen-control}
+
+## Ciencia de Datos e Innovación
+
+En Ciencia de Datos se relató trabajo con procesamiento masivo e IA. La apertura pública del geoportal fue presentada como **prevista**, sin fecha confirmada. La existencia de infraestructura no acredita su disponibilidad para el CIT. En Innovación, la reunión posterior del 27 de octubre aclaró el ciclo general de iniciativas, pero todavía falta confirmar el formato de presentación de propuestas.

@@ -1,0 +1,51 @@
+# C1 · Incendios Forestales
+
+<p class="idea-subtitle">Imágenes oportunas, combustible e infraestructura expuesta</p>
+
+<figure class="idea-hero">
+  <img src="../images/c1-severidad-de-incendios.jpeg" alt="Incendio forestal, imagen referencial">
+  <figcaption>Imagen referencial; no documenta un evento del piloto.</figcaption>
+</figure>
+
+## 1. Resumen ejecutivo
+
+Para apoyar una emergencia forestal, una imagen aislada no basta: importa **cuándo fue adquirida**, qué vegetación o combustible potencial hay en el territorio y qué viviendas, caminos o servicios podrían verse expuestos. Se propone un piloto que una actualización satelital, caracterización de combustible y capas de infraestructura, con evaluación posterior de severidad. El alcance debe formularse con una institución usuaria y como complemento de las capacidades de emergencia del CEN. La idea entra en la terna de trabajo por el voto expresado en la revisión de prioridades, con factibilidad operativa aún no demostrada.
+
+## 2. Problema, objetivo y alcance
+
+La decisión a apoyar sería **qué sectores verificar primero durante y después de un incendio**, según observaciones recientes y exposición territorial. Se distinguen tres tiempos que requieren datos y productos diferentes: preparación previa de capas de vegetación e infraestructura; situación durante el evento con observaciones disponibles y su hora de adquisición; y evaluación posincendio de área afectada y cambio de vegetación. **Un foco activo, la severidad de vegetación y el daño a un activo son conceptos distintos** y no deben aparecer como una sola medida de riesgo.
+
+La «materialidad» se tratará en dos componentes: **vegetación y combustible potencial**, con clase y condición observables, e **infraestructura y activos expuestos**, como viviendas, caminos, establecimientos y redes críticas. Su cruce identifica zonas de interés para verificación; no demuestra ignición, propagación ni daños. El territorio, usuario, evento histórico para la prueba y escala todavía deben definirse.
+
+## 3. Requerimientos e insumos
+
+Para la fase previa se necesitan mapas recientes de cobertura y combustible, límites de interfaz urbano-rural, meteorología y capas fechadas de infraestructura. Durante el evento pueden usarse detecciones térmicas de [NASA FIRMS](https://firms.modaps.eosdis.nasa.gov/) y las imágenes ópticas o radar que estén efectivamente disponibles. FIRMS distribuye focos activos globales normalmente dentro de unas tres horas de la observación, pero su resolución y frecuencia no permiten representar por sí solos el perímetro exacto ni prometer vigilancia continua. Para la fase posterior se requieren imágenes ópticas anteriores y posteriores, junto con perímetros oficiales o muestras de terreno para contraste; el [índice dNBR](https://burnseverity.cr.usgs.gov/glossary) es un indicador de cambio de vegetación, no una constatación directa de daño estructural.
+
+El CEN podría aportar una cadena de adquisición, procesamiento y publicación con metadatos de hora, resolución, nubosidad y zonas no observables. El CIT integraría las capas de materialidad y exposición, acordaría prioridades con la institución usuaria y evaluaría los productos. Faltan acuerdos de acceso, una latencia medible, imágenes útiles para un evento concreto y referencias independientes.
+
+## 4. Método y validación
+
+El piloto se iniciará con **un incendio histórico**, elegido por disponibilidad de imágenes y datos de contraste. Se preparará una capa previa de combustible potencial y activos expuestos. Para cada observación durante el evento se registrarán hora de adquisición, hora de disponibilidad, cobertura y calidad. Las detecciones se contrastarán con reportes oficiales y se señalarán incertidumbres, en especial bajo humo, nubes o entre pasos satelitales. Luego se calculará cambio espectral pre/post y se comparará con un perímetro y muestras independientes de severidad.
+
+Se reportarán oportunidad de entrega, cobertura temporal y espacial, errores de detección, exactitud del área quemada y concordancia de clases de severidad. Para la utilidad territorial se revisará si el cruce con combustible e infraestructura ordena mejor los sectores de inspección que usar solamente focos o un mapa de área quemada. Ningún resultado se publicará como daño confirmado sin verificación humana. Una fase prospectiva de emergencia solo sería admisible tras medir la latencia y acordar un protocolo institucional.
+
+## 5. Contexto de la temporada 2026–2027
+
+El [diagnóstico del 10 de diciembre de 2026 de NOAA](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_dec2026/ensodisc.shtml) sitúa el período bajo condiciones de El Niño y considera probable su continuidad hasta enero–marzo de 2027. La [Dirección Meteorológica de Chile](https://climatologia.meteochile.gob.cl/publicaciones/boletinTendenciasClimaticas/boletinTendenciasClimaticas-202611.pdf) advierte que eso **no implica automáticamente más incendios ni máximas altas en todo Chile**: el combustible acumulado y las condiciones locales de calor, humedad y viento determinan los días críticos. Por ello, El Niño justifica preparar y probar el flujo de información, mientras que cualquier activación deberá apoyarse en pronósticos y alertas territoriales actualizados. La [CONAF](https://www.conaf.cl/incendios/situacion-actual-y-pronostico-de-incendios/) publica indicadores específicos de ignición y propagación para ese fin.
+
+## 6. Resultados esperados y colaboración
+
+**Entregable:** protocolo reproducible, tablero o capas fechadas de observación, mapa de combustible potencial, inventario de activos expuestos y evaluación posincendio con incertidumbre. **Uso:** orientar inspección y coordinación, sujeto a la decisión de la autoridad competente. **Aporte académico:** medir el costo de la latencia y de la cobertura incompleta sobre la utilidad del producto, y comparar una priorización por focos con otra que añada combustible y exposición.
+
+El CIT asumiría la pregunta territorial, calidad de capas de infraestructura y validación con usuario. El CEN podría proporcionar la operación de imágenes y procesamiento oportuno, siempre que confirme capacidad, permisos y complementariedad con su trabajo de emergencias. No hay financiamiento, dedicación ni tiempos de entrega comprometidos.
+
+## 7. Juicio de evaluación
+
+La [matriz vigente](../evaluacion/matriz.qmd#matriz-vigente) prioriza C1 para prefactibilidad por la necesidad de actualización para emergencias y por integrar combustible potencial e infraestructura expuesta. Esa formulación aún no prueba el valor añadido del CEN. Se deben acordar usuario, caso retrospectivo, fuentes, tiempos de actualización, validación y encaje con su portafolio. Si no existe capacidad de adquisición y entrega apropiada, el alcance debe quedar como estudio retrospectivo sin promesa operativa.
+
+## 8. Referencias
+
+- [NOAA/CPC, diagnóstico ENSO del 10 de diciembre de 2026](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_dec2026/ensodisc.shtml) y [DMC, boletín estacional 2026–2027](https://climatologia.meteochile.gob.cl/publicaciones/boletinTendenciasClimaticas/boletinTendenciasClimaticas-202611.pdf): contexto climático y sus límites.
+- [CONAF, situación y pronóstico de incendios](https://www.conaf.cl/incendios/situacion-actual-y-pronostico-de-incendios/): variables meteorológicas y de combustible para decisiones locales.
+- [NASA FIRMS](https://firms.modaps.eosdis.nasa.gov/): detecciones térmicas cercanas al tiempo de observación.
+- [USGS, glosario de severidad posincendio](https://burnseverity.cr.usgs.gov/glossary): significado del índice dNBR.

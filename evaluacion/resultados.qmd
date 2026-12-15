@@ -1,0 +1,36 @@
+# Resultados
+
+## Decisión vigente
+
+La [matriz de decisión actual](matriz.qmd#matriz-vigente) prioriza **[A1 Expansión urbana](../seleccionadas/idea-1.qmd), [B3 Arbolado urbano](../seleccionadas/idea-2.qmd) y [C1 Incendios](../seleccionadas/idea-3.qmd)** para desarrollar fichas de prefactibilidad. La elección recoge el voto por una idea de cada temática y los requisitos de imagen expresados para cada una. **No constituye aprobación de proyectos ni confirma datos, recursos o aportes del CEN.**
+
+A1 y C1 incorporan necesidades de procesamiento y oportunidad de imágenes que podrían justificar una colaboración, pero **ese valor adicional aún debe probarse**. B3 concentra interés de ambas direcciones y también depende de imágenes finas todavía no confirmadas. No se han asignado puntajes numéricos sin evidencia.
+
+| Idea priorizada | Resultado esperado de la prefactibilidad | Condición para avanzar a propuesta conjunta |
+|---|---|---|
+| **A1** | Definir una serie de períodos regulares y comparables para detectar expansión y sellado persistentes | Municipio y territorio, escenas útiles, validación independiente y mejora demostrable frente a un producto o flujo con fuentes abiertas |
+| **B3** | Delimitar copas y estimar cobertura arbórea por barrio con incertidumbre | Imágenes submétricas o cercanas a 1 m, permisos de uso, muestras independientes y usuario municipal |
+| **C1** | Probar en un incendio histórico observaciones oportunas, combustible potencial e infraestructura expuesta | Medir latencia y cobertura, contrastar focos y severidad, y acordar utilidad y complementariedad con la línea de emergencias del CEN |
+
+## Fundamento de la selección
+
+**A1** responde al interés por imágenes de **períodos regulares**. El objetivo es evitar que una comparación de dos fechas confunda suelo desnudo temporal o estacionalidad con urbanización persistente. El [seguimiento semestral de asentamientos de la ESA](https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/tracking-urban-expansion-in-hazard-prone-areas) sirve como línea de comparación: un piloto local solo se justifica si añade una decisión municipal y validación que ese producto no ofrece por sí mismo.
+
+**B3** requiere **imágenes de alta resolución** para medir cobertura de copas, no solamente presencia general de vegetación. Su principal fortaleza en la decisión es reunir el voto de la terna y el interés de ambas direcciones. El [estudio de Chen y colaboradores](https://doi.org/10.3390/rs15030765) respalda una comparación metodológica con imágenes finas, pero no acredita disponibilidad de escenas para una comuna chilena.
+
+**C1** necesita **actualización útil durante una emergencia** y capas de dos tipos de materialidad: vegetación o combustible potencial e infraestructura expuesta. Las [detecciones de NASA FIRMS](https://firms.modaps.eosdis.nasa.gov/) son una fuente cercana al tiempo de observación; no equivalen a vigilancia continua, perímetro exacto ni daño confirmado. El [boletín estacional de la DMC](https://climatologia.meteochile.gob.cl/publicaciones/boletinTendenciasClimaticas/boletinTendenciasClimaticas-202611.pdf) sitúa la temporada 2026–2027 bajo El Niño y advierte que los días críticos dependen del tiempo local. Por ello, el primer resultado debe ser un ensayo retrospectivo de calidad y latencia, antes de prometer operación en emergencias.
+
+## Alternativas y evolución
+
+La elección de una idea por temática es un **criterio de composición de esta cartera**, no una conclusión técnica sobre las quince opciones. Si A1 no demuestra un aporte conjunto, habrá que volver a comparar las ideas del grupo A, incluida **A2 Bosque nativo**. **B2 Caminos rurales** es alternativa del grupo B si B3 no obtiene imágenes y muestras. **C2 Inundación e infraestructura** es alternativa del grupo C si C1 no demuestra oportunidad y valor institucional. **B5 Depósitos mineros** conserva interés directivo y un antecedente metodológico chileno, pero incorporarla en lugar de A1 produciría dos ideas del grupo B y requeriría revisar expresamente la regla de composición.
+
+| Momento | Terna considerada | Alcance |
+|---|---|---|
+| 5 de noviembre de 2026 | A4, B5, C5 | Sugerencia exploratoria |
+| 23 de noviembre de 2026 | A2, B5, C2 | Terna preliminar considerada durante la revisión de ideas |
+| Revisión inicial del 15 de diciembre de 2026 | B3, B5, C2 | Recomendación analítica por interés y factibilidad preliminar |
+| Voto incorporado a la revisión | **A1, B3, C1** | **Terna vigente para prefactibilidad**, una idea por temática |
+
+La primera dirección había señalado alta prioridad para A1, B3, B5, C1, C2 y C4, y segunda prioridad para A3 y B2. Marcela destacó B2, B3 y C2, y también consideró C3 y C5. Estas preferencias se registran como **interés**, no como calificación técnica. La prioridad antes asociada al identificador B4 necesita confirmación porque su contenido vigente es **agricultura de precisión**.
+
+Antes de presentar la terna al CEN deben definirse usuario, territorio, imágenes, permisos, referencias independientes, responsabilidades, presupuesto y aporte verificable de ambas instituciones. La [matriz vigente](matriz.qmd#matriz-vigente) muestra las condiciones y alternativas de la decisión actual.

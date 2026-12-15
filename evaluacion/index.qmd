@@ -1,0 +1,24 @@
+# Evaluación de Ideas
+
+La evaluación interna del CIT presenta la [matriz de decisión vigente](matriz.qmd) para la terna A1–B3–C1. [Resultados](resultados.qmd) explica la elección, sus condiciones y las alternativas. Esta revisión no sustituye la evaluación técnica y estratégica que aplica el CEN a las iniciativas ingresadas a su ciclo.
+
+La terna de trabajo expresada en el voto es **A1, B3 y C1**, una idea por temática. Su estado es **prefactibilidad condicionada**: A1 y C1 deben demostrar un aporte diferencial del CEN, y B3 necesita imágenes de resolución adecuada y muestras independientes. La recomendación analítica previa B3/B5/C2 permanece visible en [Resultados](resultados.qmd) para comparar los fundamentos de ambas decisiones.
+
+## Ideas priorizadas para prefactibilidad
+
+<div class="selected-ideas-row">
+  <a href="../seleccionadas/idea-1.html" class="selected-idea-card">
+    <img src="../images/a1-expansion-urbana.jpeg" alt="Expansión urbana, imagen referencial">
+    <span>A1 · Expansión urbana</span>
+  </a>
+  <a href="../seleccionadas/idea-2.html" class="selected-idea-card">
+    <img src="../images/b3-arbolado-urbano.jpeg" alt="Arbolado urbano, imagen referencial">
+    <span>B3 · Cobertura arbórea urbana</span>
+  </a>
+  <a href="../seleccionadas/idea-3.html" class="selected-idea-card">
+    <img src="../images/c1-severidad-de-incendios.jpeg" alt="Incendio forestal, imagen referencial">
+    <span>C1 · Incendios, combustible y exposición</span>
+  </a>
+</div>
+
+<p class="selected-ideas-note">Imágenes referenciales; no representan resultados de pilotos.</p>

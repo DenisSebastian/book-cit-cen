@@ -1,0 +1,32 @@
+# Matriz de decisión
+
+## Matriz vigente de prefactibilidad {#matriz-vigente}
+
+La decisión vigente es **desarrollar A1, B3 y C1 como fichas de prefactibilidad**, una idea por temática según el voto incorporado en diciembre de 2026. «Priorizada» significa que la idea merece una prueba de alcance, datos y colaboración; **no equivale a un proyecto aprobado ni a un puntaje técnico nuevo**. Los criterios que se revisan son problema y usuario, aporte diferencial del CEN, imágenes y validación, e interés de cartera. [Definiciones de los criterios](criterios.qmd).
+
+| Idea | Interés de cartera | Aporte CIT–CEN por demostrar | Dato y prueba decisiva | Estado actual |
+|---|---|---|---|---|
+| **[A1 Expansión urbana](../seleccionadas/idea-1.qmd)** | Voto; prioridad alta de una dirección; grupo A | El CIT define decisión municipal y valida; el CEN tendría que aportar una serie procesada o datos que mejoren una solución con fuentes abiertas | Composiciones de **períodos regulares y comparables**, referencia independiente y comparación con una línea base pública | **Priorizada para prefactibilidad; aporte CEN pendiente** |
+| **[B3 Arbolado urbano](../seleccionadas/idea-2.qmd)** | Voto; prioridad alta de una dirección y destacada por Marcela; grupo B | El CIT define barrios, muestras y uso municipal; el CEN podría aportar imágenes finas, procesamiento y especialistas | Imagen **submétrica o cercana a 1 m**, permisos y muestras independientes por barrio | **Priorizada para prefactibilidad; datos pendientes** |
+| **[C1 Incendios](../seleccionadas/idea-3.qmd)** | Voto; prioridad alta de una dirección; grupo C | El CIT integra combustible potencial, infraestructura y usuario; el CEN tendría que demostrar actualización útil y complementar su línea de emergencias | Caso retrospectivo con **hora de adquisición y entrega**, cobertura, referencias de campo y validación de severidad y exposición | **Priorizada para prefactibilidad; aporte y latencia pendientes** |
+| [B5 Depósitos mineros](../banco-ideas/tematica-b.qmd#b5) | Prioridad alta de una dirección | Inventario y usuario para botaderos de estériles y lixiviación | Imágenes de contraste y validación entre faenas | Comparador técnico; su ingreso sustituiría la regla de una idea por temática y requeriría nueva decisión |
+| [C2 Inundación](../banco-ideas/tematica-c.qmd#c2) | Prioridad alta de una dirección y destacada por Marcela | Cruce de agua observada con infraestructura y usuario de emergencias | Evento con escenas SAR útiles y referencia independiente | Alternativa si C1 no demuestra oportunidad y aporte conjunto |
+| [B2 Caminos rurales](../banco-ideas/tematica-b.qmd#b2) | Segunda prioridad de una dirección y destacada por Marcela | Actualización vial y análisis de conectividad con contraparte territorial | Imagen fina, red vial fechada y verificación topológica | Alternativa si B3 no dispone de imágenes y validación |
+
+La columna «Interés de cartera» registra preferencias, **no calidad técnica**. Para A1 y C1 todavía debe demostrarse que la colaboración con el CEN mejora el resultado respecto de un trabajo realizado solo por el CIT. Los valores de imágenes, permisos, usuarios, presupuesto y dedicaciones todavía no están confirmados. Ninguna alternativa reemplaza automáticamente a una priorizada: la sustitución requiere comparar fichas con el mismo alcance y criterios.
+
+## Ideas que permanecen en el banco
+
+Las otras nueve propuestas no quedan técnicamente descalificadas. Su estado actual responde a la composición de la terna y a la información disponible, no a una nueva evaluación negativa.
+
+| Idea | Situación en esta ronda |
+|---|---|
+| [A2 Bosque nativo](../banco-ideas/tematica-a.qmd#a2) | Opción del grupo A para revisar si A1 no supera prefactibilidad. |
+| [A3 Humedales y agua](../banco-ideas/tematica-a.qmd#a3) | Segunda prioridad de una dirección; falta definir un alcance conjunto. |
+| [A4 Línea de costa](../banco-ideas/tematica-a.qmd#a4) | Parte de la sugerencia inicial; no figura en la terna vigente. |
+| [A5 Nieve y glaciares](../banco-ideas/tematica-a.qmd#a5) | Sin preferencia expresada para esta ronda. |
+| [B1 Edificaciones](../banco-ideas/tematica-b.qmd#b1) | Sin preferencia expresada para esta ronda. |
+| [B4 Agricultura de precisión](../banco-ideas/tematica-b.qmd#b4) | La prioridad asociada al identificador debe confirmarse tras el cambio de contenido de la idea. |
+| [C3 Deslizamientos](../banco-ideas/tematica-c.qmd#c3) | Mencionada por Marcela; alternativa futura si se define un caso verificable. |
+| [C4 Calor urbano](../banco-ideas/tematica-c.qmd#c4) | Prioridad alta de una dirección; falta formular un aporte diferencial del CEN. |
+| [C5 Estrés hídrico y riego](../banco-ideas/tematica-c.qmd#c5) | Mencionada por Marcela; requiere usuario, predios y mediciones de contraste. |

@@ -1,0 +1,13 @@
+# Criterios
+
+La terna **A1, B3 y C1** se priorizó para desarrollar fichas de prefactibilidad. En esta ronda se buscó una idea de cada temática y se consideraron las preferencias expresadas por la dirección del CIT. Esa composición expresa interés de cartera; **no demuestra por sí misma viabilidad técnica ni aprobación del CEN**. La [matriz vigente](matriz.qmd) aplica los siguientes criterios de forma cualitativa.
+
+| Criterio | Pregunta de decisión | Evidencia requerida |
+|---|---|---|
+| Problema y usuario | ¿Qué decisión territorial concreta mejorará y quién usará el resultado? | Institución usuaria, territorio, unidad de análisis y decisión documentados |
+| Aporte conjunto CIT–CEN | ¿Qué aporta cada institución y qué mejora respecto de un trabajo que podría hacer el CIT con fuentes abiertas? | Datos, procesamiento o especialistas confirmados por el CEN; tareas territoriales y validación definidas por el CIT |
+| Datos y oportunidad | ¿La resolución, periodicidad y latencia permiten responder la pregunta? | Para A1, serie regular comparable; para B3, imagen cercana a 1 m; para C1, adquisición y entrega oportunas, con zonas no observables registradas |
+| Validación y aporte académico | ¿Cómo se comprobará el resultado y qué se aprenderá frente a una línea base? | Muestra independiente, método comparativo, medidas de error e incertidumbre |
+| Viabilidad de ejecución | ¿Pueden acordarse recursos, permisos y un alcance realizable? | Usuario, licencias, responsables, calendario y presupuesto documentados |
+
+El interés directivo y el equilibrio entre temáticas definieron **qué fichas estudiar primero**. Para convertir cualquiera de ellas en propuesta conjunta se deben satisfacer las condiciones de problema, colaboración, datos, validación y recursos. **A1 y C1 requieren especial atención al aporte diferencial del CEN.** Las condiciones se registran como pendientes mientras no exista confirmación; no se les asignan puntajes numéricos sin evidencia.
